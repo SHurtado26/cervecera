@@ -80,3 +80,39 @@ móvil centrada de 12 meses), sin 2020-2021.
   niveles de Barranquilla ni de cerveza sola.
 - No hay fuente abierta citable para los partidos del Junior: no se incluyen.
 - Google Trends no se usa: la única vía programática (pytrends) no es oficial.
+
+## Geografía (mejora 3)
+
+| Archivo | Fuente | Licencia |
+|---|---|---|
+| `data/raw/geo/osm_localidades.json` | OpenStreetMap vía Overpass: relaciones admin_level=8 de las 5 localidades | ODbL 1.0, © colaboradores de OpenStreetMap |
+| `data/external/ghsl/GHS_POP_E2020_GLOBE_R2023A_4326_3ss_V1_0_R8_C11.zip` (no va en git, 21 MB) | [JRC GHS-POP R2023A](https://human-settlement.emergency.copernicus.eu/ghs_pop2023.php), época 2020, 3 segundos de arco, personas por celda | CC BY 4.0, © Unión Europea. Cita: Pesaresi et al. (2024), https://doi.org/10.1080/17538947.2024.2390454 |
+
+### `data/processed/population_grid.parquet`: una fila por celda poblada (~90 m)
+
+| Columna | Descripción |
+|---|---|
+| lon, lat | centro de la celda (WGS84) |
+| pop | personas estimadas en la celda, 2020 |
+| zone_id | localidad que contiene el centro de la celda |
+
+### `data/processed/population_by_zone.csv`
+
+| zone_id | Población GHSL 2020 | Proporción | Área (km²) |
+|---|---|---|---|
+| norte_centro_historico | 343.408 | 29,5 % | 27,6 |
+| suroccidente | 309.232 | 26,5 % | 38,5 |
+| suroriente | 238.390 | 20,4 % | 17,5 |
+| metropolitana | 179.002 | 15,4 % | 11,4 |
+| riomar | 95.923 | 8,2 % | 11,4 |
+| **Total** | **1.165.955** | | **106,4** |
+
+Validación: el censo DANE 2018 ajustado da 1.206.319 habitantes (ASIS Barranquilla 2023,
+MinSalud). GHSL queda 3,3 % por debajo. El área suma 106 km² frente a los 166 km² del
+distrito, porque los polígonos de OSM de las localidades no cubren toda la zona rural y de
+agua del distrito.
+
+### Cambios a la tabla semanal (decisiones D20-D23)
+
+- `heat_excess_c` usa 32 °C y `rainy_week` usa 60 mm (desde `config/generator.yaml`).
+- `december_days`, `december_week`: la semana tiene 4 o más días de diciembre.
