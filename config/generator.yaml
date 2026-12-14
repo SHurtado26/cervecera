@@ -18,8 +18,8 @@ zones:                          # las 5 localidades oficiales de Barranquilla (m
 
 stores:
   n_total: 300
-  allocation: population        # proporcional a población por localidad (censo DANE 2018, Fase 1)
-  locations: osm                # puntos reales de OpenStreetMap; ver mejora 3
+  allocation: population        # proporcional a población GHSL 2020 por localidad (D24)
+  locations: ghsl_weighted      # puntos sintéticos dentro de celdas pobladas reales (D24)
 
 store_types:
   barrio:
@@ -37,12 +37,12 @@ store_types:
 effects:
   heat:
     effect_pct: 0.02            # por cada °C de temperatura máxima semanal sobre el umbral
-    threshold_c: 28
+    threshold_c: 32             # D20: con 28 °C el efecto nunca se apagaba (mediana 2019-2026: 32,3 °C)
     status: supuesto_simulacion
     source: pendiente_calibracion
   rain:
     effect_pct: -0.04           # semana lluviosa
-    rainy_week_mm: 20           # umbral de lluvia semanal para «semana lluviosa» (supuesto)
+    rainy_week_mm: 60           # D21: percentil 75 de lluvia semanal 2019-2026 (con 20 mm, 55 % de semanas)
     status: supuesto_simulacion
     source: pendiente_calibracion
   carnaval:
@@ -62,7 +62,11 @@ effects:
     status: supuesto_simulacion
     source: pendiente_calibracion
   match:
-    effect_pct: 0.10            # partido de la Selección o del Junior (solo si hay fuente citable)
+    effect_pct: 0.10            # D23: partido oficial de la Selección (sin amistosos ni Junior)
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  december:
+    effect_pct: 0.60            # D22: temporada decembrina; se calibra en Fase 2 con el factor DANE de diciembre (2,35, incluye tabaco)
     status: supuesto_simulacion
     source: pendiente_calibracion
 

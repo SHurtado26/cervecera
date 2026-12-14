@@ -13,11 +13,12 @@ calendar:
   - carnaval_week
   - pre_carnaval_week
   - quincena_in_week
-  - match_in_week               # solo si la Fase 1 encuentra fuente citable
+  - december_week
+  - official_match_week         # D23: solo partidos oficiales de la Selección
 
 weather:                        # variante observed o forecast_archive (experiment.yaml)
   - tmax_mean_c
-  - heat_degrees_over_28
+  - heat_excess_c               # sobre el umbral de generator.yaml (32 °C)
   - precip_mm_week
   - rainy_week
 

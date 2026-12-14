@@ -49,6 +49,7 @@ def build_weekly(daily: pd.DataFrame) -> pd.DataFrame:
     # El puente se asigna a la semana que contiene su sábado: es cuando la tienda vende
     # y se reabastece para el fin de semana largo.
     d["bridge_saturday"] = d["bridge_day"] & (d["date"].dt.day_of_week == 5)
+    d["december_day"] = d["date"].dt.month == 12
     w = d.groupby("week_start").agg(
         n_days=("date", "count"),
         tmax_mean_c=("tmax_c", "mean"),
@@ -58,6 +59,7 @@ def build_weekly(daily: pd.DataFrame) -> pd.DataFrame:
         bridge_saturdays=("bridge_saturday", "sum"),
         carnaval_days=("carnaval_day", "sum"),
         quincena_days=("quincena_day", "sum"),
+        december_days=("december_day", "sum"),
         colombia_matches=("colombia_match", "sum"),
         colombia_official_matches=("colombia_official_match", "sum"),
     )
@@ -71,6 +73,8 @@ def build_weekly(daily: pd.DataFrame) -> pd.DataFrame:
     nxt = w["carnaval_week"].shift(-1, fill_value=False)
     w["pre_carnaval_week"] = nxt & ~w["carnaval_week"]
     w["quincena_week"] = w["quincena_days"] > 0
+    # Temporada decembrina: la semana tiene al menos 4 de sus 7 días en diciembre (D22).
+    w["december_week"] = w["december_days"] >= 4
     w["match_week"] = w["colombia_matches"] > 0
     w["official_match_week"] = w["colombia_official_matches"] > 0
     w["iso_week"] = w["week_start"].dt.isocalendar().week.astype(int)
