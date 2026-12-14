@@ -15,6 +15,9 @@ data/synthetic/*
 data/processed/*
 !data/synthetic/.gitkeep
 !data/processed/.gitkeep
+# Derivados pequeños de GHSL (CC BY 4.0): se versionan para que CI no necesite el archivo de 21 MB.
+!data/processed/population_grid.parquet
+!data/processed/population_by_zone.csv
 
 # Datos externos con licencia que puede impedir redistribuirlos (Favorita)
 data/external/*
