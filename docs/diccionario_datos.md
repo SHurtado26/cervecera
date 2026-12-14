@@ -10,6 +10,8 @@ Se genera con `make exog` a partir de `data/raw/`. Ninguna tabla de esta página
 | `weather/openmeteo_previous_runs_hourly.json` | [Open-Meteo Previous Model Runs API](https://open-meteo.com/en/docs/previous-runs-api): pronóstico emitido 1 a 7 días antes, 2024-01-01 a 2026-12-06 | CC BY 4.0 | 2026-12-13 |
 | `dane/anex-EMC-SeriesIndiceEmpalmados-sep2026.xlsx` | [DANE, Encuesta Mensual de Comercio](https://www.dane.gov.co/index.php/estadisticas-por-tema/comercio-interno/encuesta-mensual-de-comercio-emc), índices empalmados, hoja 1.2 | Datos abiertos DANE, con cita de la fuente | 2026-12-13 |
 | `calendar/international_results.csv` | [martj42/international_results](https://github.com/martj42/international_results) | CC0 1.0 | 2026-12-13 |
+| `calendar/junior_matches.csv` | ESPN, `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/4815/schedule` (2019-2026) | Sin licencia declarada; solo hechos de calendario (D35) | 2026-12-13 |
+| `geo/osm_estadios.json` | OpenStreetMap vía Overpass (ways 201775192 y 201777372) | ODbL 1.0 | 2026-12-13 |
 | `calendar/carnaval_exceptions.csv` | Ingresado a mano; fuente de prensa por fila (Semana, Infobae, Portafolio) | — | 2026-12-13 |
 
 La URL exacta, la fecha y hora de descarga y el hash SHA-256 de cada archivo están en su
@@ -27,6 +29,8 @@ La URL exacta, la fecha y hora de descarga y el hash SHA-256 de cada archivo est
 | carnaval_day | bool | sábado a martes de Carnaval; falso en 2021 (virtual); 2022 usa la fecha aplazada |
 | quincena_day | bool | día 15 o último día del mes |
 | colombia_match | bool | partido de la Selección Colombia masculina de mayores |
+| junior_match, junior_playoff, junior_final | bool | partido del Junior; de fase final (cuadrangular, cuartos, semifinal o final); final |
+| junior_home_zone | str | localidad del estadio si el Junior jugó de local en Barranquilla, si no vacío |
 | colombia_official_match | bool | lo mismo, sin amistosos (eliminatorias, Copa América, Mundial) |
 
 ## `data/processed/exog_weekly.parquet`: una fila por semana (lunes a domingo)
@@ -45,6 +49,9 @@ La URL exacta, la fecha y hora de descarga y el hash SHA-256 de cada archivo est
 | quincena_days, quincena_week | días de quincena en la semana |
 | colombia_matches, match_week | partidos de la Selección en la semana |
 | colombia_official_matches, official_match_week | lo mismo, sin amistosos |
+| junior_matches, junior_match_week | partidos del Junior en la semana (cualquier torneo) |
+| junior_playoffs, junior_playoff_week; junior_finals, junior_final_week | partidos de fase final; partidos de final |
+| junior_home_<localidad>, junior_home_week | el Junior jugó de local en un estadio de esa localidad (Metropolitano: metropolitana; Romelio Martínez: norte_centro_historico) |
 | iso_week, year | semana ISO y año del lunes |
 
 ## `data/processed/weather_forecast_weekly.parquet`: pronóstico a 1 semana

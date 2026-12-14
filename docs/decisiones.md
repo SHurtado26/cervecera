@@ -55,3 +55,11 @@ Cada decisión de diseño con alternativas razonables queda aquí, con fecha y m
 | D32 | En el EDA, el efecto descriptivo de una semana se mide como venta ÷ **mediana** de las 13 semanas centradas | Media de 13 semanas | La media se infla con los picos de Carnaval y diciembre que caen en la ventana y deja las semanas tranquilas en 0,92 en vez de 1 |
 | D33 | El EDA compara la lectura descriptiva con los efectos verdaderos del generador | Mostrar solo lo descriptivo | Deja una vara explícita para la Fase 5: diciembre −14 pp, Carnaval −4 pp, eventos pequeños +3 a +4 pp |
 | D34 | Todo gráfico es Plotly y toda tabla es `itables` (ordenable; con búsqueda y páginas si pasa de 15 filas), con funciones comunes en `src/viz.py`; cada uno indica su origen | Figuras de matplotlib y tablas estáticas | Pedido del autor: el libro debe ser explorable. Las cifras en las tablas se mantienen numéricas (porcentajes ×100) para que ordenen bien |
+
+## 2026-12-13: Partidos del Junior
+
+| # | Decisión | Alternativa descartada | Motivo |
+|---|---|---|---|
+| D35 | Partidos del Atlético Junior 2019-2026 desde el calendario público de ESPN (liga, Copa Colombia, Libertadores, Sudamericana), guardando solo hechos: fecha local, rival, local o visitante, fase y estadio. Las finales de liga 2019-I, 2019-II y 2023-II se verifican en una prueba | Wikipedia por temporada (formato inestable); solo finales armadas a mano | No hay dataset abierto de la liga colombiana; ESPN tiene el calendario completo con estadio y fase. No se sube el JSON original |
+| D36 | Tres efectos sintéticos: partido del Junior +6 % (×2 en estaderos), semana de final +15 % adicional (×1,5 en estaderos) y partido de local +8 % solo en las tiendas de la localidad del estadio | Un solo efecto de partido para toda la ciudad | El estadio ubica el efecto en el mapa: Metropolitano en la localidad Metropolitana y Romelio Martínez en Norte-Centro Histórico (centros de OSM dentro de los polígonos). Es una prueba de que el modelo encuentra un efecto que solo existe en una zona |
+| D37 | En el EDA, el partido del Junior se mide como semana normal con partido frente a semana normal sin partido; la final se mide fuera de diciembre | Mismo índice que los demás eventos | El Junior juega en el 73 % de las semanas; 3 de las 10 semanas de final caen en diciembre y se mezclaban con el pico decembrino |
