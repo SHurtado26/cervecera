@@ -11,7 +11,7 @@ endif
 # Si existe el entorno virtual se usa; si no (por ejemplo en CI), el python del sistema.
 PY ?= $(if $(wildcard $(VENV_PY)),$(VENV_PY),python)
 
-.PHONY: help venv install lint test data generate train export dashboard clean
+.PHONY: help venv install lint test download exog data generate train export dashboard clean
 
 help:
 	@echo "Objetivos disponibles:"
@@ -19,7 +19,9 @@ help:
 	@echo "  make install    instala el paquete con dependencias de desarrollo"
 	@echo "  make lint       revisa estilo con ruff"
 	@echo "  make test       corre las pruebas con pytest"
-	@echo "  make data       descarga datos públicos (Fase 1, pendiente)"
+	@echo "  make download   descarga datos públicos a data/raw (Fase 1)"
+	@echo "  make exog       construye tablas exógenas y gráficos QC desde data/raw"
+	@echo "  make data       download + exog"
 	@echo "  make generate   genera ventas sintéticas (Fase 2, pendiente)"
 	@echo "  make train      entrena y evalúa modelos (Fases 4-7, pendiente)"
 	@echo "  make export     escribe outputs/handoff (Fase 10, pendiente)"
@@ -31,7 +33,7 @@ venv:
 
 install:
 	$(PY) -m pip install --upgrade pip
-	$(PY) -m pip install -e ".[dev]"
+	$(PY) -m pip install -e ".[dev,data]"
 
 lint:
 	$(PY) -m ruff check src tests
@@ -39,9 +41,18 @@ lint:
 test:
 	$(PY) -m pytest
 
+download:
+	$(PY) -X utf8 -m src.features.download
+
+exog:
+	$(PY) -X utf8 -m src.features.exogenous
+	$(PY) -X utf8 -m src.features.qc
+
+data: download exog
+
 # Los objetivos siguientes fallan a propósito hasta que su fase esté implementada,
 # para que nadie crea que produjeron algo.
-data generate train export dashboard:
+generate train export dashboard:
 	@echo "make $@: pendiente, ver docs/plan.md." && exit 1
 
 clean:
