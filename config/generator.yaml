@@ -6,8 +6,9 @@
 period:
   start: "2019-01-07"           # primer lunes de 2019
   end: "2025-12-29"             # 7 años de semanas
-# Nota: 2020-2021 incluye la pandemia en los datos públicos reales; el generador decide
-# en Fase 2 si la modela o la excluye del periodo de calibración.
+# D25: el mundo sintético no tiene pandemia (no hay confinamientos simulados). La calibración
+# con el DANE excluye 2020-2021. El Carnaval virtual de 2021 sí se respeta porque es un dato
+# de calendario.
 
 zones:                          # las 5 localidades oficiales de Barranquilla (mejora 3)
   - riomar
@@ -20,6 +21,12 @@ stores:
   n_total: 300
   allocation: population        # proporcional a población GHSL 2020 por localidad (D24)
   locations: ghsl_weighted      # puntos sintéticos dentro de celdas pobladas reales (D24)
+
+# Logística de recepción por tipo (supuestos para el contrato con el Proyecto 2).
+store_logistics:
+  barrio: { open_time: "08:00", close_time: "12:00", service_minutes: 10 }
+  minimercado: { open_time: "07:00", close_time: "11:00", service_minutes: 15 }
+  estadero: { open_time: "10:00", close_time: "14:00", service_minutes: 20 }
 
 store_types:
   barrio:
@@ -79,7 +86,8 @@ heterogeneity:
 trend:
   annual_pct: 0.02              # supuesto
 seasonality:
-  fourier_terms: 2              # forma calibrada contra el índice DANE (mejora 2)
+  fourier_terms: 2              # forma de enero a noviembre calibrada con el DANE (mejora 2, D26)
+  calibrate_from: dane_emc_alcohol  # data/processed/dane_alcohol_seasonal_factors.csv
 
 noise:
   distribution: negative_binomial
@@ -97,6 +105,7 @@ censoring:                      # agotados (demanda censurada)
 misspecification:
   enabled: true
   heat_nonlinear: true          # efecto del calor cuadrático por encima del umbral
+  heat_quadratic_pct: 0.004     # +0,4 % adicional por (°C sobre el umbral)^2
   rain_x_carnaval: -0.10        # interacción: Carnaval con lluvia rinde menos
 placebo:
   name: placebo_signal          # variable aleatoria sin efecto; el modelo no debe encontrarle uno
