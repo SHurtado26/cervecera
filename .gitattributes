@@ -1,0 +1,4 @@
+# Los datos crudos se guardan byte a byte: su hash SHA-256 está en el .meta.json.
+data/raw/** -text
+# Makefile siempre con LF para que funcione en Linux y Windows.
+Makefile text eol=lf

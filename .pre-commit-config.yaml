@@ -1,3 +1,5 @@
+# Los datos crudos no se tocan: su hash está registrado en .meta.json.
+exclude: ^data/raw/
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v5.0.0

@@ -1,0 +1,10 @@
+{
+  "file": "openmeteo_era5_daily.json",
+  "source": "Open-Meteo Historical Weather API, modelo ERA5",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=10.9685&longitude=-74.7813&start_date=1981-01-01&end_date=2026-12-06&daily=temperature_2m_max%2Ctemperature_2m_mean%2Cprecipitation_sum&timezone=America%2FBogota&models=era5",
+  "license": "CC BY 4.0 - Weather data by Open-Meteo.com (https://open-meteo.com/). Generated using Copernicus Climate Change Service information.",
+  "downloaded_at_utc": "2026-12-14T01:57:36Z",
+  "sha256": "0d96711fb878680628258c01120fd2f16d30ac52cd7cbea70a3cd146fd01b8e1",
+  "bytes": 473420,
+  "notes": "Clima diario observado (reanálisis) en la celda de grilla de Barranquilla."
+}

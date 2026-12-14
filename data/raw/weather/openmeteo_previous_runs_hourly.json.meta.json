@@ -1,0 +1,10 @@
+{
+  "file": "openmeteo_previous_runs_hourly.json",
+  "source": "Open-Meteo Previous Model Runs API (modelo best_match)",
+  "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=10.9685&longitude=-74.7813&start_date=2024-01-01&end_date=2026-12-06&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day2%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day4%2Ctemperature_2m_previous_day5%2Ctemperature_2m_previous_day6%2Ctemperature_2m_previous_day7%2Cprecipitation_previous_day1%2Cprecipitation_previous_day2%2Cprecipitation_previous_day3%2Cprecipitation_previous_day4%2Cprecipitation_previous_day5%2Cprecipitation_previous_day6%2Cprecipitation_previous_day7%2Ctemperature_2m%2Cprecipitation&timezone=America%2FBogota",
+  "license": "CC BY 4.0 - Weather data by Open-Meteo.com (https://open-meteo.com/). Generated using Copernicus Climate Change Service information.",
+  "downloaded_at_utc": "2026-12-14T01:58:55Z",
+  "sha256": "20409439a139ee2a7f23a6f5733642e4e58a503b6a1abb6968e5de82ae59f555",
+  "bytes": 2545999,
+  "notes": "Pronóstico horario emitido N días antes de la hora válida (N=1..7). Disponible desde enero de 2024 para la mayoría de modelos."
+}

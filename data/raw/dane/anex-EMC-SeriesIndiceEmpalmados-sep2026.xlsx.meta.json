@@ -1,0 +1,10 @@
+{
+  "file": "anex-EMC-SeriesIndiceEmpalmados-sep2026.xlsx",
+  "source": "DANE, EMC, índices empalmados de ventas por línea de mercancía (ene 2013-sep 2026)",
+  "url": "https://www.dane.gov.co/files/operaciones/EMC/anex-EMC-SeriesIndiceEmpalmados-sep2026.xlsx",
+  "license": "Datos abiertos DANE; citar la fuente: DANE - Encuesta Mensual de Comercio (EMC).",
+  "downloaded_at_utc": "2026-12-14T01:58:57Z",
+  "sha256": "1ced188ca12171e49cc014b505fec559994aff833e69012932ea19e3727ad3c5",
+  "bytes": 285756,
+  "notes": "Hoja 1.2: valores reales, base 2019=100, total nacional. Se usa la columna '2. Bebidas alcohólicas, cigarros, cigarrillos y productos del tabaco'. Cifras provisionales (p) sujetas a revisión por el DANE."
+}

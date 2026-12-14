@@ -1,0 +1,10 @@
+{
+  "file": "international_results.csv",
+  "source": "Mart Jürisoo, International football results from 1872",
+  "url": "https://raw.githubusercontent.com/martj42/international_results/master/results.csv",
+  "license": "CC0 1.0 Universal (https://github.com/martj42/international_results)",
+  "downloaded_at_utc": "2026-12-14T01:58:59Z",
+  "sha256": "c1773d3e75629ceaa8215f09173f00a9053c04ecfb6bd1beb0b76080b1528dfb",
+  "bytes": 3776581,
+  "notes": "Solo selecciones nacionales masculinas mayores. Se filtran partidos de Colombia."
+}
