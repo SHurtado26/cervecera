@@ -26,3 +26,6 @@ data/external/*
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Libro (Jupyter Book)
+_build/

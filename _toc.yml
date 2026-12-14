@@ -1,0 +1,7 @@
+format: jb-book
+root: intro
+chapters:
+  - file: metodologia
+  - file: notebooks/01_datos_publicos
+  - file: notebooks/02_generador
+  - file: notebooks/03_eda

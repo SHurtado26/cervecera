@@ -1,0 +1,67 @@
+# De la demanda a la ruta: pronóstico de cerveza en Barranquilla
+
+```{image} _static/portada.png
+:alt: Mapa de 300 tiendas sobre la población de Barranquilla y serie de demanda y venta semanal
+:width: 100%
+:align: center
+```
+
+## Santiago Hurtado Jiménez
+
+Estudiante de Ciencia de Datos, Universidad del Norte · [github.com/SHurtado26](https://github.com/SHurtado26)
+
+:::{admonition} Introducción
+:class: tip
+
+- Una cervecera que vende por **tiendas de barrio** tiene que decidir cada semana **cuántas cajas despachar a cada tienda**. Si se queda corta, la tienda se agota y la venta se pierde. Si se pasa, el producto se queda quieto y el camión hizo viajes de más.
+- En Barranquilla la demanda la mueven el **calor**, la **lluvia**, la **quincena**, los **festivos**, los **partidos de la Selección**, **diciembre** y, sobre todo, el **Carnaval**, que cambia de fecha cada año.
+- Este proyecto responde: **¿cuántas cajas necesita cada tienda y cada zona cada semana, con qué rango de incertidumbre, y cuánto inventario de seguridad conviene llevar?**
+- No entrega un solo número sino un **rango (P10, P50 y P90)** y una **cantidad a despachar** por tienda. Esa cantidad es la entrada de un segundo proyecto que **optimiza las rutas** de reparto: por eso el nombre, «de la demanda a la ruta».
+- Herramientas: `Python`, `pandas`, `scikit-learn`, `LightGBM`, `statsforecast`, regresión cuantílica conformal, simulación Monte Carlo y un servidor MCP.
+- Es un **proyecto personal e independiente**. No está afiliado a ninguna cervecera ni usa sus datos.
+:::
+
+:::{admonition} Honestidad de datos: tres capas
+:class: warning
+
+No hay datos reales de ventas de ninguna empresa. El proyecto se construye en tres capas:
+
+| Capa | Qué es | Origen |
+|---|---|---|
+| A | Clima, pronóstico del tiempo archivado, calendario, Carnaval, partidos, población por localidad, índice de ventas del DANE | **Público y real**, con fuente, licencia y fecha de descarga |
+| B | Ventas por tienda y semana | **Sintético**: un generador con efectos verdaderos conocidos, movido por los datos reales de la capa A |
+| C | Validación | Se mide si los modelos **recuperan los efectos verdaderos** y si sus rangos cumplen la cobertura prometida |
+
+Como en el mundo sintético se conoce la verdad, se puede comprobar algo que con datos reales es imposible: si el modelo encontró los efectos correctos. Para mostrar que el método también funciona fuera del mundo sintético, se aplicará a un dataset **real** de ventas de licores, vino y cerveza (Corporación Favorita, Ecuador).
+
+Cada tabla y gráfico indica si su dato es sintético o real.
+:::
+
+:::{admonition} Hallazgos hasta ahora
+:class: important
+
+- **Las fechas pesan más que el clima.** En los datos de la red, diciembre vende +46 % frente a octubre-noviembre y una semana de Carnaval +30 % frente a una semana normal. El calor suma cerca de 1 % por grado y una semana lluviosa resta 2,5 %.
+- **Los agotados esconden demanda justo en los picos.** El 12,7 % de las semanas una tienda vende todo lo que tenía; en Carnaval, el 22,9 %. La venta registrada deja por fuera el 4,4 % de la demanda de la red y el 8,2 % en Carnaval.
+- **Mirar solo la venta engaña.** Una lectura descriptiva acierta qué eventos importan, pero subestima diciembre en 14 puntos y sobreestima los partidos, festivos y quincenas en 3 a 4 puntos. Corregir eso es el trabajo de los modelos.
+- **Una tienda varía 38 % de una semana a otra** aun sin eventos: un solo número no basta para despachar, hace falta un rango y una regla de decisión.
+
+Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en los capítulos 2 y 3.
+:::
+
+## Contenido
+
+| Capítulo | Estado |
+|---|---|
+| [Metodología](metodologia.md) | En curso |
+| [1. Datos públicos de Barranquilla](notebooks/01_datos_publicos.ipynb) | Completado |
+| [2. Generador con verdad conocida](notebooks/02_generador.ipynb) | Completado |
+| [3. Análisis exploratorio](notebooks/03_eda.ipynb) | Completado |
+| 4. Modelos base | Pendiente |
+| 5. Pronóstico probabilístico y corrección de agotados | Pendiente |
+| 6. Tiendas, zonas y ciudad: pronósticos coherentes | Pendiente |
+| 7. Validación con origen móvil | Pendiente |
+| 8. Cuánto despachar: regla de decisión | Pendiente |
+| 9. Escenarios | Pendiente |
+| 10. Contrato de datos para el proyecto de rutas | Pendiente |
+
+**Código y datos:** [github.com/SHurtado26/cervecera](https://github.com/SHurtado26/cervecera). Las decisiones de diseño, con su motivo, están en [docs/decisiones.md](https://github.com/SHurtado26/cervecera/blob/main/docs/decisiones.md).

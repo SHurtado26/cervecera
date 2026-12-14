@@ -1,0 +1,47 @@
+title: De la demanda a la ruta · Pronóstico de cerveza en Barranquilla
+author: Santiago Hurtado Jiménez
+copyright: "2026"
+logo: _static/logo.png
+only_build_toc_files: true
+
+# Los notebooks se publican con las salidas guardadas: se ejecutan con `make notebooks`
+# antes de subirlos, así que no se re-ejecutan al construir el libro.
+execute:
+  execute_notebooks: "off"
+
+repository:
+  url: https://github.com/SHurtado26/cervecera
+  branch: main
+
+html:
+  use_repository_button: true
+  use_issues_button: false
+  use_edit_page_button: false
+  home_page_in_navbar: true
+
+sphinx:
+  config:
+    language: es
+    html_show_copyright: true
+    html_context:
+      default_mode: dark
+    # Botón para mostrar u ocultar el código (celdas con la etiqueta hide-input)
+    nb_code_prompt_show: "Ver código"
+    nb_code_prompt_hide: "Ocultar código"
+    # Las salidas en Markdown de los notebooks se leen como MyST para que sus tablas se dibujen
+    nb_render_markdown_format: myst
+
+# El libro solo incluye lo que está en _toc.yml; estas carpetas no son páginas.
+exclude_patterns:
+  - .venv/*
+  - data/*
+  - outputs/*
+  - tests/*
+  - src/*
+  - _build/*
+  - .pytest_cache/*
+  - .ruff_cache/*
+  - README.md
+  - MODEL_CARD.md
+  - INTERFACE.md
+  - docs/*
