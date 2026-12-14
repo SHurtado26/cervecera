@@ -1,0 +1,10 @@
+{
+  "file": "osm_localidades.json",
+  "source": "OpenStreetMap vía Overpass API: relaciones admin_level=8 de Barranquilla",
+  "url": "https://overpass-api.de/api/interpreter (consulta: [out:json][timeout:120];rel(id:13466677,13466581,13466464,13460108,13460109);out geom;)",
+  "license": "ODbL 1.0 - (c) OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
+  "downloaded_at_utc": "2026-12-14T02:19:36Z",
+  "sha256": "e1e6a664e34f9a3b49c41d075d197c536c297d4ae025223b8f500bdaf4ff47c7",
+  "bytes": 146857,
+  "notes": "Polígonos de las 5 localidades."
+}

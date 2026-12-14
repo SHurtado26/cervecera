@@ -43,9 +43,11 @@ test:
 
 download:
 	$(PY) -X utf8 -m src.features.download
+	$(PY) -X utf8 -m src.features.geography --download
 
 exog:
 	$(PY) -X utf8 -m src.features.exogenous
+	$(PY) -X utf8 -m src.features.geography
 	$(PY) -X utf8 -m src.features.qc
 
 data: download exog
