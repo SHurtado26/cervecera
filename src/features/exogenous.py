@@ -17,11 +17,14 @@ import pandas as pd
 
 from src.config import ROOT, load_config
 from src.features.calendar import build_daily_calendar, carnaval_table
+from src.features.geography import LOCALIDADES
 from src.features.weather import load_forecast_daily, load_observed_daily
 
 PROCESSED = ROOT / "data" / "processed"
 DANE_FILE = ROOT / "data" / "raw" / "dane" / "anex-EMC-SeriesIndiceEmpalmados-sep2026.xlsx"
 DANE_COLUMN_PREFIX = "2. Bebidas alcohólicas"
+
+ZONES = sorted(LOCALIDADES.values())
 
 MONTHS_ES = {
     "enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7,
@@ -62,6 +65,9 @@ def build_weekly(daily: pd.DataFrame) -> pd.DataFrame:
         december_days=("december_day", "sum"),
         colombia_matches=("colombia_match", "sum"),
         colombia_official_matches=("colombia_official_match", "sum"),
+        junior_matches=("junior_match", "sum"),
+        junior_finals=("junior_final", "sum"),
+        junior_playoffs=("junior_playoff", "sum"),
     )
     w = w[w["n_days"] == 7].drop(columns="n_days").reset_index()
     w["heat_excess_c"] = (w["tmax_mean_c"] - threshold).clip(lower=0)
@@ -77,6 +83,15 @@ def build_weekly(daily: pd.DataFrame) -> pd.DataFrame:
     w["december_week"] = w["december_days"] >= 4
     w["match_week"] = w["colombia_matches"] > 0
     w["official_match_week"] = w["colombia_official_matches"] > 0
+    w["junior_match_week"] = w["junior_matches"] > 0
+    w["junior_final_week"] = w["junior_finals"] > 0
+    w["junior_playoff_week"] = w["junior_playoffs"] > 0
+    # Partido del Junior de local: una columna por localidad (la del estadio).
+    home = d[d["junior_home_zone"] != ""].groupby(["week_start", "junior_home_zone"]).size()
+    for zone in ZONES:
+        weeks = home.xs(zone, level=1).index if zone in home.index.get_level_values(1) else []
+        w[f"junior_home_{zone}"] = w["week_start"].isin(weeks)
+    w["junior_home_week"] = w[[f"junior_home_{z}" for z in ZONES]].any(axis=1)
     w["iso_week"] = w["week_start"].dt.isocalendar().week.astype(int)
     w["year"] = w["week_start"].dt.year
     return w
