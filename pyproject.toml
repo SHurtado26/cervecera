@@ -67,4 +67,4 @@ select = ["E", "F", "W", "I", "B", "UP"]
 
 [tool.ruff.lint.per-file-ignores]
 # La celda de arranque agrega el repo a sys.path antes de importar.
-"notebooks/*.ipynb" = ["E402", "E501"]
+"notebooks/*.ipynb" = ["E402", "E501", "E702"]
