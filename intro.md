@@ -14,7 +14,7 @@ Estudiante de Ciencia de Datos, Universidad del Norte · [github.com/SHurtado26]
 :class: tip
 
 - Una cervecera que vende por **tiendas de barrio** tiene que decidir cada semana **cuántas cajas despachar a cada tienda**. Si se queda corta, la tienda se agota y la venta se pierde. Si se pasa, el producto se queda quieto y el camión hizo viajes de más.
-- En Barranquilla la demanda la mueven el **calor**, la **lluvia**, la **quincena**, los **festivos**, los **partidos de la Selección**, **diciembre** y, sobre todo, el **Carnaval**, que cambia de fecha cada año.
+- En Barranquilla la demanda la mueven el **calor**, la **lluvia**, la **quincena**, los **festivos**, los **partidos de la Selección y del Junior**, **diciembre** y, sobre todo, el **Carnaval**, que cambia de fecha cada año.
 - Este proyecto responde: **¿cuántas cajas necesita cada tienda y cada zona cada semana, con qué rango de incertidumbre, y cuánto inventario de seguridad conviene llevar?**
 - No entrega un solo número sino un **rango (P10, P50 y P90)** y una **cantidad a despachar** por tienda. Esa cantidad es la entrada de un segundo proyecto que **optimiza las rutas** de reparto: por eso el nombre, «de la demanda a la ruta».
 - Herramientas: `Python`, `pandas`, `scikit-learn`, `LightGBM`, `statsforecast`, regresión cuantílica conformal, simulación Monte Carlo y un servidor MCP.
@@ -40,9 +40,10 @@ Cada tabla y gráfico indica si su dato es sintético o real.
 :::{admonition} Hallazgos hasta ahora
 :class: important
 
-- **Las fechas pesan más que el clima.** En los datos de la red, diciembre vende +46 % frente a octubre-noviembre y una semana de Carnaval +30 % frente a una semana normal. El calor suma cerca de 1 % por grado y una semana lluviosa resta 2,5 %.
-- **Los agotados esconden demanda justo en los picos.** El 12,7 % de las semanas una tienda vende todo lo que tenía; en Carnaval, el 22,9 %. La venta registrada deja por fuera el 4,4 % de la demanda de la red y el 8,2 % en Carnaval.
-- **Mirar solo la venta engaña.** Una lectura descriptiva acierta qué eventos importan, pero subestima diciembre en 14 puntos y sobreestima los partidos, festivos y quincenas en 3 a 4 puntos. Corregir eso es el trabajo de los modelos.
+- **Las fechas pesan más que el clima.** En los datos de la red, diciembre vende +42 % frente a octubre-noviembre y una semana de Carnaval +30 % frente a una semana normal. El calor suma cerca de 1,3 % por grado y una semana lluviosa resta 3,4 %.
+- **El Junior se nota donde juega.** Cuando es local en el Metropolitano, la localidad Metropolitana pasa de 15,9 % a 16,9 % de la venta de la ciudad. Pero como juega casi tres de cada cuatro semanas, una lectura simple no ve el efecto de que juegue: se confunde con el nivel normal de venta.
+- **Los agotados esconden demanda justo en los picos.** El 12,7 % de las semanas una tienda vende todo lo que tenía; en Carnaval, el 23,7 %. La venta registrada deja por fuera el 4,5 % de la demanda de la red y el 9,1 % en Carnaval.
+- **Mirar solo la venta engaña.** Una lectura descriptiva acierta qué eventos importan, pero subestima diciembre en 17 puntos y el partido del Junior en 7, y sobreestima los eventos que coinciden con otros en 2 a 7 puntos. Corregir eso es el trabajo de los modelos.
 - **Una tienda varía 38 % de una semana a otra** aun sin eventos: un solo número no basta para despachar, hace falta un rango y una regla de decisión.
 
 Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en los capítulos 2 y 3.

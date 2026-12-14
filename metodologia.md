@@ -13,6 +13,7 @@
 | [DANE, Encuesta Mensual de Comercio](https://www.dane.gov.co/index.php/estadisticas-por-tema/comercio-interno/encuesta-mensual-de-comercio-emc) | Índice real de ventas de bebidas alcohólicas y tabaco, 2013-2026: forma de la temporada | Uso libre con cita |
 | Librería `holidays` y reglas de calendario | Festivos de Colombia (Ley Emiliani), puentes, quincenas, fechas del Carnaval | MIT |
 | [martj42, resultados internacionales](https://github.com/martj42/international_results) | Partidos oficiales de la Selección Colombia | CC0 |
+| ESPN, calendario del Atlético Junior | Partidos del Junior 2019-2026 (liga, Copa Colombia, Libertadores, Sudamericana): fecha, rival, local o visitante, fase y estadio | Sin licencia declarada: se guardan solo hechos de calendario |
 | [OpenStreetMap](https://www.openstreetmap.org) | Límites de las 5 localidades de Barranquilla | ODbL |
 | [GHSL GHS-POP R2023A](https://human-settlement.emergency.copernicus.eu/) | Población en celdas de unos 90 m: dónde vive la gente | CC BY 4.0 |
 
@@ -22,7 +23,7 @@ Cada archivo descargado guarda su URL, licencia, fecha y huella (`sha256`), y un
 
 - **300 tiendas** repartidas entre las 5 localidades según su población (GHSL) y ubicadas en celdas pobladas reales: 60 % tiendas de barrio, 25 % minimercados, 15 % estaderos.
 - **365 semanas** (enero de 2019 a diciembre de 2025). La demanda sigue una binomial negativa cuyo nivel depende del clima, el calendario, la tendencia y una temporada **calibrada con el índice del DANE**.
-- **Efectos verdaderos conocidos**, guardados en una tabla: por ejemplo, Carnaval +30 % (+45 % en estaderos), diciembre +60 %, quincena +5 %, lluvia −4 %.
+- **Efectos verdaderos conocidos**, guardados en una tabla: por ejemplo, Carnaval +30 % (+45 % en estaderos), diciembre +60 %, quincena +5 %, lluvia −4 %, partido del Junior +6 % (+12 % en estaderos), final del Junior +15 % adicional y partido de local +8 % solo en la localidad del estadio.
 - **Agotados**: cada tienda pide según lo que vendió las 4 semanas anteriores. Cuando la demanda supera el inventario, solo se registra lo que había (venta censurada). El factor de seguridad se ajustó para que el 11,5 % de las semanas queden censuradas.
 - **Trampas para los modelos**: un efecto del calor que no es lineal, un Carnaval lluvioso que vende menos y una variable **placebo** sin ningún efecto. Un modelo que encuentre efecto en el placebo está sobreajustando.
 
