@@ -35,3 +35,14 @@ Cada decisión de diseño con alternativas razonables queda aquí, con fecha y m
 | D22 | Efecto explícito de temporada decembrina, semana con 4 o más días de diciembre; valor inicial +60 % a calibrar en Fase 2 (aprobado) | Solo términos de Fourier | El DANE muestra diciembre en 2,35 veces la media; dos términos de Fourier no capturan un pico de un mes. El índice incluye tabaco y cadenas, así que el valor para tiendas de barrio se fija por debajo y queda como supuesto |
 | D23 | Solo partidos oficiales de la Selección (aprobado) | Incluir amistosos | 11,6 % de semanas en vez de 20 % |
 | D24 | Población: GHS-POP R2023A 2020 (JRC, CC BY 4.0) sumada dentro de los polígonos OSM de las localidades; tiendas ubicadas en celdas pobladas, con probabilidad proporcional a su población (aprobado) | Conteo de edificaciones OSM; solo tiendas reales de OSM | No hay cifra citable de población por localidad; OSM tiene pocas tiendas mapeadas y sesgadas hacia supermercados. Validación: GHSL suma 1.165.955 personas en 2020, 3,3 % menos que el censo DANE 2018 ajustado (1.206.319, ASIS Barranquilla 2023) |
+
+## 2026-12-13: Fase 2
+
+| # | Decisión | Alternativa descartada | Motivo |
+|---|---|---|---|
+| D25 | El mundo sintético no tiene pandemia; la calibración DANE excluye 2020-2021; el Carnaval virtual de 2021 sí se respeta | Simular confinamientos | Simularlos exigiría fechas y magnitudes con fuente y desviaría el proyecto de su pregunta. Queda como limitación |
+| D26 | Forma estacional de enero a noviembre: 2 pares de Fourier ajustados al log del factor mensual DANE (R² = 0,77); diciembre y tendencia quedan como supuestos | Calibrar los 12 meses y la tendencia | El DANE incluye tabaco y cadenas: implicaría diciembre +143 % y crecimiento real de 3,1 %/año. Se usan +60 % y 2 %, y ambos valores del DANE se reportan |
+| D27 | Trampas para el modelo: calor cuadrático (+0,4 % por °C²), Carnaval lluvioso −10 % y placebo con efecto 0 | Generador idéntico a la forma del modelo | Evita la circularidad: recuperar efectos de un generador con la misma forma sería trivial |
+| D28 | Factor de seguridad del inventario ajustado por bisección hasta 11,5 % de semanas censuradas (centro del rango 8-15 %): resultó 1,68 | Fijar 1,10 a mano | Con 1,10 y media móvil de ventas censuradas, el agotado se dispara; el rango objetivo era el requisito, no el factor |
+| D29 | Bandera de agotado observable = venta igual al inventario (12,7 % de semanas); censura verdadera = demanda mayor al inventario (11,5 %) | Una sola bandera | Una empresa real solo ve la primera; la diferencia son semanas donde la demanda igualó justo el inventario |
+| D30 | Ventanas de recepción y minutos de servicio por tipo de tienda en config (supuestos para el Proyecto 2) | Dejarlo para la Fase 10 | `stores.parquet` del contrato los necesita y dependen del tipo |

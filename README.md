@@ -1,6 +1,6 @@
 # Cervecera: pronóstico probabilístico de demanda y reposición en Barranquilla
 
-> **Estado: Fase 0 (preparación).** Todavía no hay resultados. Ninguna cifra de este
+> **Estado: Fase 2 (generador sintético).** Todavía no hay resultados de modelos. Ninguna cifra de este
 > repositorio debe leerse como resultado hasta que aparezca en la sección «Resultados»,
 > generada por código del propio repositorio.
 
@@ -54,6 +54,11 @@ tests/         pytest
 outputs/       handoff/ (contrato para el Proyecto 2) y registro de experimentos
 docs/          plan de trabajo y registro de decisiones
 ```
+
+## Notebooks (se ven en GitHub con sus salidas)
+
+- [01 · Datos públicos de Barranquilla](notebooks/01_datos_publicos.ipynb): clima, pronóstico archivado, calendario, DANE y población.
+- [02 · Generador con verdad conocida](notebooks/02_generador.ipynb): efectos verdaderos, tiendas, ventas y agotados (sintético).
 
 ## Plan y decisiones
 
