@@ -46,3 +46,11 @@ Cada decisión de diseño con alternativas razonables queda aquí, con fecha y m
 | D28 | Factor de seguridad del inventario ajustado por bisección hasta 11,5 % de semanas censuradas (centro del rango 8-15 %): resultó 1,68 | Fijar 1,10 a mano | Con 1,10 y media móvil de ventas censuradas, el agotado se dispara; el rango objetivo era el requisito, no el factor |
 | D29 | Bandera de agotado observable = venta igual al inventario (12,7 % de semanas); censura verdadera = demanda mayor al inventario (11,5 %) | Una sola bandera | Una empresa real solo ve la primera; la diferencia son semanas donde la demanda igualó justo el inventario |
 | D30 | Ventanas de recepción y minutos de servicio por tipo de tienda en config (supuestos para el Proyecto 2) | Dejarlo para la Fase 10 | `stores.parquet` del contrato los necesita y dependen del tipo |
+
+## 2026-12-13: Fase 3 y libro
+
+| # | Decisión | Alternativa descartada | Motivo |
+|---|---|---|---|
+| D31 | Sitio público como Jupyter Book (`jupyter-book<2`) publicado por GitHub Actions, con los notebooks ya ejecutados (`execute_notebooks: off`) | Sitio Jekyll que muestra el README; HTML de los notebooks guardado en el repositorio | Mismo formato que los otros proyectos del portafolio; el CI no necesita los datos sintéticos, que no se suben |
+| D32 | En el EDA, el efecto descriptivo de una semana se mide como venta ÷ **mediana** de las 13 semanas centradas | Media de 13 semanas | La media se infla con los picos de Carnaval y diciembre que caen en la ventana y deja las semanas tranquilas en 0,92 en vez de 1 |
+| D33 | El EDA compara la lectura descriptiva con los efectos verdaderos del generador | Mostrar solo lo descriptivo | Deja una vara explícita para la Fase 5: diciembre −14 pp, Carnaval −4 pp, eventos pequeños +3 a +4 pp |

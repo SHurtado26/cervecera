@@ -1,6 +1,6 @@
 # Cervecera: pronóstico probabilístico de demanda y reposición en Barranquilla
 
-> **Estado: Fase 2 (generador sintético).** Todavía no hay resultados de modelos. Ninguna cifra de este
+> **Estado: Fase 3 (análisis exploratorio).** Todavía no hay resultados de modelos. Ninguna cifra de este
 > repositorio debe leerse como resultado hasta que aparezca en la sección «Resultados»,
 > generada por código del propio repositorio.
 
@@ -55,10 +55,18 @@ outputs/       handoff/ (contrato para el Proyecto 2) y registro de experimentos
 docs/          plan de trabajo y registro de decisiones
 ```
 
+## Libro del proyecto
+
+**https://shurtado26.github.io/cervecera/**: los notebooks con sus gráficos, la metodología y
+los hallazgos, en formato Jupyter Book. Se publica solo en cada push a `main`
+(`.github/workflows/deploy-book.yml`). Para construirlo en local: `pip install "jupyter-book<2"`
+y `jupyter-book build .`.
+
 ## Notebooks (se ven en GitHub con sus salidas)
 
 - [01 · Datos públicos de Barranquilla](notebooks/01_datos_publicos.ipynb): clima, pronóstico archivado, calendario, DANE y población.
 - [02 · Generador con verdad conocida](notebooks/02_generador.ipynb): efectos verdaderos, tiendas, ventas y agotados (sintético).
+- [03 · Análisis exploratorio](notebooks/03_eda.ipynb): ventas por zona, temporada, clima, eventos y agotados, y cuánto se aleja la lectura descriptiva de la verdad (sintético).
 
 ## Plan y decisiones
 
