@@ -1,0 +1,30 @@
+# Variables del modelo. Regla: ninguna variable puede usar información posterior
+# al origen del pronóstico (tests/test_features.py lo verificará desde la Fase 4).
+
+target: sales_observed          # la versión corregida por censura usa además stockout_flag
+
+lags_weeks: [1, 2, 4, 8, 52]
+rolling_means_weeks: [4, 8, 13]  # calculadas solo con semanas anteriores al origen
+
+calendar:
+  - week_of_year_fourier
+  - holiday_in_week
+  - bridge_weekend              # puente festivo
+  - carnaval_week
+  - pre_carnaval_week
+  - quincena_in_week
+  - match_in_week               # solo si la Fase 1 encuentra fuente citable
+
+weather:                        # variante observed o forecast_archive (experiment.yaml)
+  - tmax_mean_c
+  - heat_degrees_over_28
+  - precip_mm_week
+  - rainy_week
+
+store:
+  - store_type
+  - zone_id
+
+carnaval:
+  # Fechas ingresadas a mano y documentadas con fuente en data/raw/carnaval_dates.csv (Fase 1).
+  window: sabado_a_martes_de_carnaval

@@ -1,0 +1,99 @@
+# Parámetros del generador sintético (Capa B).
+# IMPORTANTE: los efectos de este archivo son SUPUESTOS DE SIMULACIÓN, no hechos del mercado.
+# Se calibrarán contra cifras públicas en la Fase 2 (mejora 2) y cada valor final
+# registrará de dónde salió en el campo `source`.
+
+period:
+  start: "2019-01-07"           # primer lunes de 2019
+  end: "2025-12-29"             # 7 años de semanas
+# Nota: 2020-2021 incluye la pandemia en los datos públicos reales; el generador decide
+# en Fase 2 si la modela o la excluye del periodo de calibración.
+
+zones:                          # las 5 localidades oficiales de Barranquilla (mejora 3)
+  - riomar
+  - norte_centro_historico
+  - suroccidente
+  - suroriente
+  - metropolitana
+
+stores:
+  n_total: 300
+  allocation: population        # proporcional a población por localidad (censo DANE 2018, Fase 1)
+  locations: osm                # puntos reales de OpenStreetMap; ver mejora 3
+
+store_types:
+  barrio:
+    share: 0.60
+    base_boxes_per_week: 18     # supuesto
+  minimercado:
+    share: 0.25
+    base_boxes_per_week: 35     # supuesto
+  estadero:
+    share: 0.15
+    base_boxes_per_week: 45     # supuesto
+
+# Efectos verdaderos. effect_pct es el cambio porcentual en la media;
+# el generador usa beta = ln(1 + effect_pct) en la escala logarítmica.
+effects:
+  heat:
+    effect_pct: 0.02            # por cada °C de temperatura máxima semanal sobre el umbral
+    threshold_c: 28
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  rain:
+    effect_pct: -0.04           # semana lluviosa
+    rainy_week_mm: 20           # umbral de lluvia semanal para «semana lluviosa» (supuesto)
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  carnaval:
+    effect_pct: 0.30            # semana de Carnaval
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  pre_carnaval:
+    effect_pct: 0.08            # semana previa
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  holiday:
+    effect_pct: 0.06            # semana con festivo o puente
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  quincena:
+    effect_pct: 0.05            # semana que contiene día 15 o último del mes
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  match:
+    effect_pct: 0.10            # partido de la Selección o del Junior (solo si hay fuente citable)
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+
+# Respuesta distinta por tipo de tienda: multiplica effect_pct.
+heterogeneity:
+  estadero: { carnaval: 1.5, match: 2.0, holiday: 1.3 }
+  minimercado: { heat: 1.2 }
+  barrio: {}
+
+trend:
+  annual_pct: 0.02              # supuesto
+seasonality:
+  fourier_terms: 2              # forma calibrada contra el índice DANE (mejora 2)
+
+noise:
+  distribution: negative_binomial
+  dispersion_by_type: { barrio: 8.0, minimercado: 12.0, estadero: 5.0 }   # supuesto
+  store_random_effect_sd: 0.25  # dispersión de la base entre tiendas (log)
+
+censoring:                      # agotados (demanda censurada)
+  enabled: true
+  inventory_policy: moving_average_times_factor
+  window_weeks: 4
+  safety_factor: 1.10
+  target_stockout_share: [0.08, 0.15]   # rango objetivo de semanas con agotado
+
+# Pruebas de honestidad (mejora 6): cosas que el generador hace y el modelo no conoce.
+misspecification:
+  enabled: true
+  heat_nonlinear: true          # efecto del calor cuadrático por encima del umbral
+  rain_x_carnaval: -0.10        # interacción: Carnaval con lluvia rinde menos
+placebo:
+  name: placebo_signal          # variable aleatoria sin efecto; el modelo no debe encontrarle uno
+  effect_pct: 0.0

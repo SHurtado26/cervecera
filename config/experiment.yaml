@@ -1,0 +1,37 @@
+# Configuración del experimento de pronóstico.
+# Todo lo que cambie aquí cambia los resultados: cada corrida registra este archivo
+# (su hash) en outputs/experiments.csv y en outputs/handoff/manifest.json.
+
+seed: 20261213            # semilla global; las semillas de cada módulo se derivan de esta
+
+frequency: W-MON          # semanas que empiezan el lunes (week_start del contrato)
+unit: cajas               # unidad única de demanda en todo el proyecto
+
+horizons: [1, 2, 3, 4, 5, 6, 7, 8]   # semanas hacia adelante
+quantiles: [0.1, 0.5, 0.9]
+
+calibration:
+  method: conformalized_quantile_regression
+  nominal_coverage: 0.80         # intervalo P10-P90
+  tolerance_pp: 3                # cobertura aceptada: 77 % a 83 % (se fija en PREREGISTRO.md)
+
+rolling_origin:
+  scheme: expanding              # ventana creciente, como en ALEE
+  min_train_weeks: 156           # 3 años mínimos de entrenamiento
+  step_weeks: 4                  # cada cuánto avanza el origen
+  n_folds: 12
+
+weather_variants:
+  - observed                     # clima observado (cota superior, no realista)
+  - forecast_archive             # pronóstico real archivado (mejora 4); se verifica en Fase 1
+
+significance:
+  test: diebold_mariano
+  alpha: 0.05
+  multiple_testing: holm         # corrección por comparaciones múltiples (zona x horizonte)
+
+metrics:
+  point: [wape, smape]
+  probabilistic: [pinball, crps_approx]
+  calibration: [coverage, mean_interval_width]
+  decision: [total_cost, stockout_rate, mean_overage]
