@@ -125,6 +125,8 @@ RAW_FILES = [
     "dane/anex-EMC-SeriesIndiceEmpalmados-sep2026.xlsx",
     "calendar/international_results.csv",
     "geo/osm_localidades.json",
+    "calendar/junior_matches.csv",
+    "geo/osm_estadios.json",
 ]
 
 
@@ -168,3 +170,29 @@ def test_population_matches_census_order_of_magnitude():
     # Censo DANE 2018 ajustado: 1.206.319 (ASIS Barranquilla 2023, MinSalud). Margen ±15 %.
     assert 0.85 * 1_206_319 < total < 1.15 * 1_206_319
     assert grid["zone_id"].nunique() == 5
+
+
+# ---------- partidos del Junior (ESPN, D35) ----------
+def test_junior_known_league_finals_present():
+    """Finales de liga del Junior verificadas en Wikipedia (temporadas 2019 y 2023 de la
+    Categoría Primera A): 2019-I contra Pasto, 2019-II contra América, 2023-II contra Medellín."""
+    m = pd.read_csv(ROOT / "data" / "raw" / "calendar" / "junior_matches.csv")
+    finals = m[(m["competition"] == "liga") & (m["stage_class"] == "final")]
+    got = {(d[:7], o) for d, o in zip(finals["date_local"], finals["opponent"], strict=True)}
+    for month, rival in [
+        ("2019-06", "Deportivo Pasto"),
+        ("2019-12", "América de Cali"),
+        ("2023-12", "Independiente Medellín"),
+    ]:
+        assert (month, rival) in got
+    # «Finalización» es el nombre del torneo, no una final: no debe marcarse como final.
+    assert not m.loc[m["stage"] == "Finalización", "stage_class"].eq("final").any()
+
+
+def test_junior_home_matches_located_in_metropolitana():
+    from src.features.calendar import stadium_zones
+
+    assert stadium_zones()["Metropolitano Roberto Meléndez"] == "metropolitana"
+    w = pd.read_parquet(ROOT / "data" / "processed" / "exog_weekly.parquet")
+    assert (w["junior_home_week"] <= w["junior_match_week"]).all()
+    assert (w["junior_final_week"] <= w["junior_match_week"]).all()

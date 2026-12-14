@@ -40,7 +40,9 @@ def _one_store_per_type(cfg):
     )
 
 
-@pytest.mark.parametrize("effect", ["carnaval", "quincena", "december", "match", "rain"])
+@pytest.mark.parametrize(
+    "effect", ["carnaval", "quincena", "december", "match", "rain", "junior_match", "junior_final"]
+)
 def test_mean_responds_exactly_to_each_effect(cfg, effect):
     """Quitar un efecto cambia log μ exactamente en β verdadero, solo en sus semanas."""
     stores = _one_store_per_type(cfg)
@@ -146,3 +148,29 @@ def test_same_seed_same_data(out):
 def test_different_seed_different_data(out):
     other = run(seed=123)
     assert other["manifest"]["data_hash"] != out["manifest"]["data_hash"]
+
+
+def test_junior_home_only_moves_the_stadium_zone(cfg):
+    """El partido de local suma β solo a las tiendas de la localidad del estadio esa semana."""
+    zones = cfg["zones"]
+    stores = pd.DataFrame(
+        {
+            "store_type": ["barrio"] * len(zones),
+            "zone_id": zones,
+            "base_log": [0.0] * len(zones),
+        }
+    )
+    drivers = weekly_drivers(cfg)
+    coefs, placebo = [0.0] * 4, np.zeros(len(drivers))
+    cfg_off = copy.deepcopy(cfg)
+    cfg_off["effects"]["junior_home"]["effect_pct"] = 0.0
+    diff = log_mu(stores, drivers, true_effects(cfg), cfg, coefs, placebo) - log_mu(
+        stores, drivers, true_effects(cfg_off), cfg_off, coefs, placebo
+    )
+    beta = np.log1p(cfg["effects"]["junior_home"]["effect_pct"])
+    for i, zone in enumerate(zones):
+        expected = beta * drivers[f"junior_home_{zone}"].to_numpy()
+        np.testing.assert_allclose(diff[i], expected, atol=1e-12)
+    # El estadio Metropolitano está en la localidad Metropolitana: ahí se concentra el efecto.
+    assert drivers["junior_home_metropolitana"].sum() > 100
+    assert drivers["junior_home_riomar"].sum() == 0
