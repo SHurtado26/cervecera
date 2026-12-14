@@ -1,0 +1,10 @@
+{
+  "file": "junior_matches.csv",
+  "source": "ESPN, calendario del Atlético Junior (team id 4815)",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/{col.1|col.copa|conmebol.libertadores|conmebol.sudamericana}/teams/4815/schedule?season={2019..2026}",
+  "license": "Sin licencia declarada (API pública no documentada de ESPN). Se guardan solo hechos de calendario, no el contenido original.",
+  "downloaded_at_utc": "2026-12-14T03:13:33Z",
+  "sha256": "12f0409f602ae3f0382f821eceea75d2102f77699a183d489d822ad995aff82b",
+  "bytes": 66413,
+  "notes": "Fecha local America/Bogota. stage_class: final, playoff (cuadrangulares, semifinales, cuartos) o regular. Las finales de liga se verifican contra Wikipedia en tests/test_features_phase1.py."
+}

@@ -1,0 +1,44 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-14T03:13:10Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 201775192,
+  "center": {
+    "lat": 10.9269470,
+    "lon": -74.8005111
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "Estadio Metropolitano Roberto Meléndez",
+    "wikidata": "Q1369387",
+    "wikipedia": "es:Estadio Metropolitano Roberto Meléndez"
+  }
+},
+{
+  "type": "way",
+  "id": 201777372,
+  "center": {
+    "lat": 10.9938201,
+    "lon": -74.8070611
+  },
+  "tags": {
+    "addr:city": "Barranquilla",
+    "addr:street": "Calle 72",
+    "leisure": "stadium",
+    "name": "Estadio Romelio Martínez",
+    "smoking": "no",
+    "sport": "soccer",
+    "wikidata": "Q3495849",
+    "wikipedia": "es:Estadio Municipal Romelio Martínez"
+  }
+}
+
+  ]
+}

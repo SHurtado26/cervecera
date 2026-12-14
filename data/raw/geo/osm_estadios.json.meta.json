@@ -1,0 +1,10 @@
+{
+  "file": "osm_estadios.json",
+  "source": "OpenStreetMap vía Overpass API",
+  "url": "https://overpass-api.de/api/interpreter?data=[out:json];way(id:201775192,201777372);out center tags;",
+  "license": "ODbL 1.0 - © OpenStreetMap contributors",
+  "downloaded_at_utc": "2026-12-14T03:14:18Z",
+  "sha256": "65920feec8c1c3de27189faacfcb05134008f0144bd145ede554fcff1724c550",
+  "bytes": 961,
+  "notes": "Centro de los estadios del Junior; ubica la localidad de cada partido de local."
+}

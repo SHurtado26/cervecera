@@ -1,0 +1,459 @@
+espn_event_id,date_local,kickoff_utc,competition,stage,stage_class,home,opponent,venue,venue_city,neutral_site,status
+533748,2019-01-30,2019-01-31T01:00Z,liga,Apertura,regular,True,Patriotas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533735,2019-02-02,2019-02-02T23:00Z,liga,Apertura,regular,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533726,2019-02-10,2019-02-11T01:00Z,liga,Apertura,regular,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+533719,2019-02-16,2019-02-17T00:45Z,liga,Apertura,regular,True,Águilas Doradas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+534517,2019-02-20,2019-02-21T01:00Z,liga,Apertura,regular,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+533707,2019-02-24,2019-02-25T00:30Z,liga,Apertura,regular,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+533694,2019-02-27,2019-02-28T01:00Z,liga,Apertura,regular,True,Envigado FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533686,2019-03-02,2019-03-02T22:00Z,liga,Apertura,regular,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+530798,2019-03-06,2019-03-07T00:30Z,libertadores,Group Stage,regular,True,Palmeiras,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533673,2019-03-09,2019-03-10T00:45Z,liga,Apertura,regular,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+530780,2019-03-13,2019-03-13T22:15Z,libertadores,Group Stage,regular,False,San Lorenzo,Nuevo Gasómetro,Buenos Aires,False,STATUS_FULL_TIME
+533667,2019-03-17,2019-03-17T20:30Z,liga,Apertura,regular,False,Unión Magdalena,Estadio Sierra Nevada,Magdalena,False,STATUS_FULL_TIME
+533651,2019-03-24,2019-03-24T22:00Z,liga,Apertura,regular,True,Atlético Huila,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533640,2019-03-27,2019-03-27T23:15Z,liga,Apertura,regular,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533647,2019-03-30,2019-03-30T21:00Z,liga,Apertura,regular,False,Jaguares de Córdoba,Jaraguay (Municipal de Montería),Montería,False,STATUS_FULL_TIME
+530753,2019-04-02,2019-04-03T00:30Z,libertadores,Group Stage,regular,False,Melgar,Estadio Monumental de la UNSA,Arequipa,False,STATUS_FULL_TIME
+533627,2019-04-06,2019-04-07T01:00Z,liga,Apertura,regular,False,Internacional de Bogotá,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+530750,2019-04-10,2019-04-11T00:30Z,libertadores,Group Stage,regular,False,Palmeiras,Allianz Parque,Sao Paulo,False,STATUS_FULL_TIME
+533612,2019-04-14,2019-04-14T22:00Z,liga,Apertura,regular,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533606,2019-04-17,2019-04-18T01:00Z,liga,Apertura,regular,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+533596,2019-04-21,2019-04-21T23:00Z,liga,Apertura,regular,True,Deportivo Pasto,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+530747,2019-04-25,2019-04-26T00:00Z,libertadores,Group Stage,regular,True,San Lorenzo,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533586,2019-04-28,2019-04-28T22:00Z,liga,Apertura,regular,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+533571,2019-05-02,2019-05-02T23:15Z,liga,Apertura,regular,True,Alianza FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533567,2019-05-05,2019-05-05T20:30Z,liga,Apertura,regular,False,Cúcuta Deportivo,General Santander,Cúcuta,False,STATUS_FULL_TIME
+532780,2019-05-08,2019-05-09T00:30Z,libertadores,Group Stage,regular,True,Melgar,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+539861,2019-05-12,2019-05-13T00:00Z,liga,Apertura - Quadrangular,playoff,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+539857,2019-05-16,2019-05-17T00:00Z,liga,Apertura - Quadrangular,playoff,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+539855,2019-05-19,2019-05-20T00:00Z,liga,Apertura - Quadrangular,playoff,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+539850,2019-05-26,2019-05-26T22:15Z,liga,Apertura - Quadrangular,playoff,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+539845,2019-06-02,2019-06-03T00:15Z,liga,Apertura - Quadrangular,playoff,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+539841,2019-06-05,2019-06-05T23:00Z,liga,Apertura - Quadrangular,playoff,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+540883,2019-06-08,2019-06-09T00:30Z,liga,Apertura - Finals,final,True,Deportivo Pasto,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+540884,2019-06-12,2019-06-13T00:45Z,liga,Apertura - Finals,final,False,Deportivo Pasto,Nemesio Camacho (El Campin),Bogota,False,STATUS_FINAL_PEN
+534079,2019-07-13,2019-07-13T22:00Z,liga,Finalización,regular,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+534068,2019-07-21,2019-07-21T22:45Z,liga,Finalización,regular,False,Patriotas,La Independencia,Tunja,False,STATUS_FULL_TIME
+534056,2019-07-28,2019-07-29T00:30Z,liga,Finalización,regular,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+534041,2019-08-04,2019-08-04T22:00Z,liga,Finalización,regular,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+541412,2019-08-08,2019-08-09T00:30Z,copa_colombia,Round of 16,playoff,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+534037,2019-08-11,2019-08-11T23:00Z,liga,Finalización,regular,False,Águilas Doradas,Alberto Grisales,Rionegro,False,STATUS_FULL_TIME
+541406,2019-08-15,2019-08-15T23:00Z,copa_colombia,Round of 16,playoff,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+534025,2019-08-18,2019-08-18T22:00Z,liga,Finalización,regular,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+534016,2019-08-21,2019-08-21T23:00Z,liga,Finalización,regular,False,Envigado FC,Polideportivo Sur,Envigado,False,STATUS_FULL_TIME
+534009,2019-08-24,2019-08-24T22:00Z,liga,Finalización,regular,True,Once Caldas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+556603,2019-08-29,2019-08-30T01:00Z,copa_colombia,Quarterfinals,playoff,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+533996,2019-09-01,2019-09-01T23:00Z,liga,Finalización,regular,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+533990,2019-09-07,2019-09-07T22:00Z,liga,Finalización,regular,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+556597,2019-09-12,2019-09-13T01:15Z,copa_colombia,Quarterfinals,playoff,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FINAL_PEN
+533977,2019-09-15,2019-09-16T01:00Z,liga,Finalización,regular,False,Atlético Huila,Guillermo Plazas Alcid,Neiva,False,STATUS_FULL_TIME
+533966,2019-09-22,2019-09-23T00:30Z,liga,Finalización,regular,True,Jaguares de Córdoba,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533957,2019-09-30,2019-09-30T14:00Z,liga,Finalización,regular,False,Unión Magdalena,Estadio Sierra Nevada,Magdalena,False,STATUS_FULL_TIME
+533947,2019-10-03,2019-10-03T21:00Z,liga,Finalización,regular,True,Internacional de Bogotá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533936,2019-10-06,2019-10-06T21:00Z,liga,Finalización,regular,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+533925,2019-10-09,2019-10-10T01:00Z,liga,Finalización,regular,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533916,2019-10-12,2019-10-12T20:00Z,liga,Finalización,regular,False,Deportivo Pasto,Municipal de Ipiales,Ipiales,False,STATUS_FULL_TIME
+533909,2019-10-19,2019-10-20T01:00Z,liga,Finalización,regular,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+533897,2019-10-24,2019-10-24T22:30Z,liga,Finalización,regular,False,Alianza FC,Daniel Villa Zapata,Barrancabermeja,False,STATUS_FULL_TIME
+533884,2019-10-29,2019-10-30T00:30Z,liga,Finalización,regular,True,Cúcuta Deportivo,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+559392,2019-11-10,2019-11-10T22:00Z,liga,Finalización - Quadrangular,playoff,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+559388,2019-11-14,2019-11-15T00:00Z,liga,Finalización - Quadrangular,playoff,False,Cúcuta Deportivo,General Santander,Cúcuta,False,STATUS_FULL_TIME
+559383,2019-11-17,2019-11-17T23:30Z,liga,Finalización - Quadrangular,playoff,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+559378,2019-11-20,2019-11-21T00:00Z,liga,Finalización - Quadrangular,playoff,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+559374,2019-11-24,2019-11-24T22:00Z,liga,Finalización - Quadrangular,playoff,True,Cúcuta Deportivo,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+559372,2019-11-27,2019-11-28T00:30Z,liga,Finalización - Quadrangular,playoff,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+560288,2019-12-01,2019-12-02T00:00Z,liga,Finalización - Finals,final,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+560287,2019-12-07,2019-12-07T21:00Z,liga,Finalización - Finals,final,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+565028,2020-01-25,2020-01-25T23:10Z,liga,Apertura,regular,True,Internacional de Bogotá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+565014,2020-01-28,2020-01-29T01:10Z,liga,Apertura,regular,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+565003,2020-02-01,2020-02-01T23:10Z,liga,Apertura,regular,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+564995,2020-02-08,2020-02-09T01:15Z,liga,Apertura,regular,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+564987,2020-02-16,2020-02-16T23:10Z,liga,Apertura,regular,True,Once Caldas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+564975,2020-02-23,2020-02-23T14:30Z,liga,Apertura,regular,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+564965,2020-02-28,2020-02-29T00:40Z,liga,Apertura,regular,True,Jaguares de Córdoba,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+561258,2020-03-04,2020-03-05T00:30Z,libertadores,Group Stage,regular,True,Flamengo,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+564955,2020-03-07,2020-03-08T01:30Z,liga,Apertura,regular,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+561307,2020-03-11,2020-03-12T00:30Z,libertadores,Group Stage,regular,False,Independiente del Valle,Estadio Olímpico Atahualpa,Quito,False,STATUS_FULL_TIME
+561247,2020-09-17,2020-09-18T02:00Z,libertadores,Group Stage,regular,False,Barcelona SC,Estadio Banco Pichincha,Quito,False,STATUS_FULL_TIME
+564947,2020-09-20,2020-09-21T00:45Z,liga,Apertura,regular,True,Águilas Doradas,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+561230,2020-09-22,2020-09-23T00:30Z,libertadores,Group Stage,regular,True,Independiente del Valle,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+564935,2020-09-26,2020-09-26T23:05Z,liga,Apertura,regular,False,Envigado FC,Polideportivo Sur,Envigado,False,STATUS_FULL_TIME
+561214,2020-09-30,2020-10-01T00:30Z,libertadores,Group Stage,regular,True,Barcelona SC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+564925,2020-10-04,2020-10-04T21:00Z,liga,Apertura,regular,False,Patriotas,La Independencia,Tunja,False,STATUS_FULL_TIME
+564913,2020-10-07,2020-10-08T01:10Z,liga,Apertura,regular,True,Deportivo Pasto,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+564904,2020-10-10,2020-10-11T01:10Z,liga,Apertura,regular,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+582778,2020-10-14,2020-10-15T01:10Z,liga,Apertura,regular,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+564884,2020-10-18,2020-10-18T19:00Z,liga,Apertura,regular,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+561205,2020-10-21,2020-10-22T00:30Z,libertadores,Group Stage,regular,False,Flamengo,Estadio do Maracana,Rio de Janeiro,False,STATUS_FULL_TIME
+564878,2020-10-24,2020-10-25T00:10Z,liga,Apertura,regular,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+587515,2020-10-29,2020-10-30T00:30Z,sudamericana,Second Phase,regular,False,Plaza Colonia,Alberto Suppici,Colonia del Sacramento,False,STATUS_FULL_TIME
+564864,2020-11-01,2020-11-01T21:00Z,liga,Apertura,regular,False,Cúcuta Deportivo,Centenario de Armenia,Buenos Aires,False,STATUS_FULL_TIME
+587497,2020-11-05,2020-11-06T00:30Z,sudamericana,Second Phase,regular,True,Plaza Colonia,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+564849,2020-11-08,2020-11-08T23:05Z,liga,Apertura,regular,True,Alianza FC,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+564843,2020-11-11,2020-11-11T21:00Z,liga,Apertura,regular,False,Jaguares de Córdoba,Jaraguay (Municipal de Montería),Montería,False,STATUS_FULL_TIME
+564830,2020-11-15,2020-11-15T23:00Z,liga,Apertura,regular,True,Boyacá Chicó FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+588114,2020-11-18,2020-11-18T20:30Z,copa_colombia,Round of 16,playoff,False,Envigado FC,Polideportivo Sur,Envigado,False,STATUS_FINAL_PEN
+588590,2020-11-22,2020-11-22T23:05Z,liga,Playoffs - Quarterfinals,playoff,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+588100,2020-11-26,2020-11-27T00:30Z,sudamericana,Round of 16,playoff,True,Unión La Calera,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+588587,2020-11-29,2020-11-30T01:00Z,liga,Playoffs - Quarterfinals,playoff,False,Deportes Tolima,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+588106,2020-12-03,2020-12-03T22:15Z,sudamericana,Round of 16,playoff,False,Unión La Calera,Estadio Municipal Nicolás Chahuán,La Calera,False,STATUS_FINAL_PEN
+589956,2020-12-06,2020-12-07T01:00Z,liga,Playoffs - Semifinals,playoff,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+589993,2020-12-09,2020-12-10T00:30Z,sudamericana,Quarterfinals,playoff,True,Coquimbo Unido,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+590203,2020-12-13,2020-12-14T01:00Z,liga,Playoffs - Semifinals,playoff,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+589989,2020-12-16,2020-12-17T00:30Z,sudamericana,Quarterfinals,playoff,False,Coquimbo Unido,Francisco Sánchez Rumoroso,Coquimbo,False,STATUS_FULL_TIME
+591702,2021-01-13,2021-01-14T01:00Z,copa_colombia,Quarterfinals,playoff,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+592054,2021-01-16,2021-01-17T00:30Z,liga,Apertura,regular,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+592045,2021-01-25,2021-01-25T22:30Z,liga,Apertura,regular,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+592033,2021-01-30,2021-01-31T01:10Z,liga,Apertura,regular,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+592027,2021-02-03,2021-02-03T19:00Z,liga,Apertura,regular,False,Internacional de Bogotá,Héctor El Zipa González,Zipaquirá,False,STATUS_FULL_TIME
+592014,2021-02-06,2021-02-06T22:30Z,liga,Apertura,regular,True,Alianza FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+592008,2021-02-13,2021-02-14T01:00Z,liga,Apertura,regular,False,Envigado FC,Polideportivo Sur,Envigado,False,STATUS_FULL_TIME
+591999,2021-02-17,2021-02-18T01:10Z,liga,Apertura,regular,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+591992,2021-02-20,2021-02-21T01:00Z,liga,Apertura,regular,False,Boyacá Chicó FC,La Independencia,Tunja,False,STATUS_FULL_TIME
+591985,2021-02-23,2021-02-24T01:00Z,liga,Apertura,regular,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+591975,2021-02-27,2021-02-28T01:00Z,liga,Apertura,regular,False,Patriotas,La Independencia,Tunja,False,STATUS_FULL_TIME
+591961,2021-03-05,2021-03-06T01:00Z,liga,Apertura,regular,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+594748,2021-03-10,2021-03-11T00:30Z,libertadores,Second Stage,regular,False,Caracas FC,Estadio Olímpico de la UCV,Caracas,False,STATUS_FULL_TIME
+591957,2021-03-14,2021-03-15T01:00Z,liga,Apertura,regular,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+594740,2021-03-17,2021-03-18T00:30Z,libertadores,Second Stage,regular,True,Caracas FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+591946,2021-03-20,2021-03-20T22:40Z,liga,Apertura,regular,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+591938,2021-03-24,2021-03-24T22:30Z,liga,Apertura,regular,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+591929,2021-03-27,2021-03-27T23:05Z,liga,Apertura,regular,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+591920,2021-03-30,2021-03-31T01:05Z,liga,Apertura,regular,False,Jaguares de Córdoba,Jaraguay (Municipal de Montería),Montería,False,STATUS_FULL_TIME
+591913,2021-04-04,2021-04-05T01:00Z,liga,Apertura,regular,True,Águilas Doradas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+596906,2021-04-08,2021-04-09T00:30Z,libertadores,Third Stage,regular,False,Bolívar,Estadio Hernando Siles,La Paz,False,STATUS_FULL_TIME
+591903,2021-04-11,2021-04-11T22:40Z,liga,Apertura,regular,False,Deportivo Pasto,Departamental Libertad,Pasto,False,STATUS_FULL_TIME
+596900,2021-04-15,2021-04-16T00:30Z,libertadores,Third Stage,regular,True,Bolívar,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+600895,2021-04-22,2021-04-23T02:00Z,libertadores,Group Stage,regular,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+601501,2021-04-25,2021-04-25T20:30Z,liga,Quarterfinals,playoff,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+600886,2021-04-28,2021-04-29T00:00Z,libertadores,Group Stage,regular,False,River Plate,Mâs Monumental,Buenos Aires,False,STATUS_FULL_TIME
+601506,2021-05-02,2021-05-02T18:00Z,liga,Quarterfinals,playoff,False,Independiente Santa Fe,Centenario de Armenia,Buenos Aires,False,STATUS_FULL_TIME
+600865,2021-05-06,2021-05-07T00:00Z,libertadores,Group Stage,regular,True,Fluminense,Estadio Banco Pichincha,Quito,False,STATUS_FULL_TIME
+600854,2021-05-12,2021-05-13T00:00Z,libertadores,Group Stage,regular,True,River Plate,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+600842,2021-05-18,2021-05-19T00:30Z,libertadores,Group Stage,regular,False,Fluminense,Estadio do Maracana,Rio de Janeiro,False,STATUS_FULL_TIME
+600830,2021-05-25,2021-05-25T22:15Z,libertadores,Group Stage,regular,False,Independiente Santa Fe,Estadio Universidad Indoamérica Bellavista,Ambato,False,STATUS_FULL_TIME
+602112,2021-06-10,2021-06-10T21:00Z,liga,Semifinals,playoff,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+602110,2021-06-13,2021-06-13T18:30Z,liga,Semifinals,playoff,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+603176,2021-07-14,2021-07-15T00:30Z,sudamericana,Round of 16,playoff,True,Libertad,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+614157,2021-07-17,2021-07-17T20:30Z,liga,Clausura,regular,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+603166,2021-07-21,2021-07-22T00:30Z,sudamericana,Round of 16,playoff,False,Libertad,Estadio ueno Defensores del Chaco,Asunción,False,STATUS_FULL_TIME
+614145,2021-07-25,2021-07-25T22:40Z,liga,Clausura,regular,True,Envigado FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+614137,2021-07-31,2021-08-01T01:10Z,liga,Clausura,regular,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+614130,2021-08-08,2021-08-08T23:05Z,liga,Clausura,regular,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+614117,2021-08-15,2021-08-15T21:00Z,liga,Clausura,regular,False,Jaguares de Córdoba,Jaraguay (Municipal de Montería),Montería,False,STATUS_FULL_TIME
+614108,2021-08-21,2021-08-21T23:05Z,liga,Clausura,regular,True,Once Caldas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+618609,2021-08-25,2021-08-25T23:00Z,copa_colombia,Round of 16,playoff,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+614095,2021-08-29,2021-08-29T21:00Z,liga,Clausura,regular,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+618600,2021-09-01,2021-09-02T01:00Z,copa_colombia,Round of 16,playoff,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+614076,2021-09-12,2021-09-12T21:00Z,liga,Clausura,regular,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+614062,2021-09-18,2021-09-18T23:05Z,liga,Clausura,regular,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+614081,2021-09-22,2021-09-23T01:00Z,liga,Clausura,regular,True,Atlético Huila,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+614057,2021-09-25,2021-09-25T21:00Z,liga,Clausura,regular,False,Águilas Doradas,Alberto Grisales,Rionegro,False,STATUS_FULL_TIME
+614049,2021-10-01,2021-10-02T01:05Z,liga,Clausura,regular,True,Patriotas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+614038,2021-10-11,2021-10-12T01:05Z,liga,Clausura,regular,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+614026,2021-10-17,2021-10-18T01:10Z,liga,Clausura,regular,True,Jaguares de Córdoba,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+614018,2021-10-23,2021-10-24T01:10Z,liga,Clausura,regular,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+614004,2021-10-28,2021-10-28T23:05Z,liga,Clausura,regular,True,Deportes Quindío,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+613994,2021-11-01,2021-11-01T21:00Z,liga,Clausura,regular,True,Deportivo Pasto,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+613987,2021-11-07,2021-11-07T21:00Z,liga,Clausura,regular,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+613978,2021-11-17,2021-11-18T01:05Z,liga,Clausura,regular,True,Internacional de Bogotá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+613967,2021-11-21,2021-11-21T20:30Z,liga,Clausura,regular,False,Alianza FC,Daniel Villa Zapata,Barrancabermeja,False,STATUS_FULL_TIME
+622000,2021-11-27,2021-11-28T01:05Z,liga,Playoffs - Semifinals,playoff,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+622024,2021-12-01,2021-12-02T01:05Z,liga,Playoffs - Semifinals,playoff,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+622019,2021-12-04,2021-12-04T22:30Z,liga,Playoffs - Semifinals,playoff,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+622015,2021-12-08,2021-12-08T22:00Z,liga,Playoffs - Semifinals,playoff,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+622010,2021-12-11,2021-12-11T23:30Z,liga,Playoffs - Semifinals,playoff,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+622007,2021-12-15,2021-12-15T23:00Z,liga,Playoffs - Semifinals,playoff,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626502,2022-01-22,2022-01-23T01:15Z,liga,Apertura,regular,True,Patriotas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626490,2022-01-26,2022-01-27T01:15Z,liga,Apertura,regular,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+626482,2022-01-29,2022-01-29T23:10Z,liga,Apertura,regular,True,Internacional de Bogotá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626470,2022-02-02,2022-02-03T01:15Z,liga,Apertura,regular,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+626463,2022-02-07,2022-02-07T23:10Z,liga,Apertura,regular,True,Águilas Doradas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626451,2022-02-12,2022-02-12T23:10Z,liga,Apertura,regular,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+626441,2022-02-16,2022-02-17T01:15Z,liga,Apertura,regular,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+626426,2022-02-20,2022-02-20T23:10Z,liga,Apertura,regular,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626421,2022-02-26,2022-02-26T23:10Z,liga,Apertura,regular,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+626414,2022-03-05,2022-03-05T21:05Z,liga,Apertura,regular,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+624898,2022-03-10,2022-03-11T00:30Z,sudamericana,First Stage,regular,False,Internacional de Bogotá,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+624880,2022-03-17,2022-03-18T00:30Z,sudamericana,First Stage,regular,True,Internacional de Bogotá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626400,2022-03-20,2022-03-20T23:10Z,liga,Apertura,regular,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+626389,2022-03-25,2022-03-25T21:00Z,liga,Apertura,regular,True,Deportivo Pasto,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626380,2022-03-30,2022-03-31T01:00Z,liga,Apertura,regular,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+626365,2022-04-02,2022-04-03T01:15Z,liga,Apertura,regular,True,Alianza FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+633571,2022-04-06,2022-04-06T22:15Z,sudamericana,Group Stage,regular,False,Unión (Santa Fe),15 de Abril,"Rosario, Santa Fe",False,STATUS_FULL_TIME
+626360,2022-04-09,2022-04-10T01:15Z,liga,Apertura,regular,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+633559,2022-04-13,2022-04-14T00:30Z,sudamericana,Group Stage,regular,True,Fluminense,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626347,2022-04-16,2022-04-17T01:15Z,liga,Apertura,regular,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+634262,2022-04-20,2022-04-20T23:00Z,copa_colombia,Round of 16,playoff,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626339,2022-04-23,2022-04-24T01:10Z,liga,Apertura,regular,False,Unión Magdalena,Estadio Sierra Nevada,Magdalena,False,STATUS_FULL_TIME
+633541,2022-04-28,2022-04-29T00:30Z,sudamericana,Group Stage,regular,False,Oriente Petrolero,Estadio Ramón Tahuichi,Santa Cruz,False,STATUS_FULL_TIME
+626331,2022-05-01,2022-05-02T01:15Z,liga,Apertura,regular,True,Envigado FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+633523,2022-05-04,2022-05-05T00:30Z,sudamericana,Group Stage,regular,False,Fluminense,Estadio do Maracana,Rio de Janeiro,False,STATUS_FULL_TIME
+626319,2022-05-08,2022-05-08T19:00Z,liga,Apertura,regular,False,Cortuluá,Doce de Octubre,Tuluá,False,STATUS_FULL_TIME
+634270,2022-05-11,2022-05-12T01:10Z,copa_colombia,Round of 16,playoff,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+626313,2022-05-14,2022-05-14T23:00Z,liga,Apertura,regular,True,Jaguares de Córdoba,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+633514,2022-05-17,2022-05-18T00:30Z,sudamericana,Group Stage,regular,True,Oriente Petrolero,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+635105,2022-05-21,2022-05-22T00:30Z,liga,Semifinals,playoff,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+633500,2022-05-26,2022-05-27T00:30Z,sudamericana,Group Stage,regular,True,Unión (Santa Fe),Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+635109,2022-05-31,2022-05-31T23:00Z,liga,Semifinals,playoff,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+635116,2022-06-04,2022-06-05T00:30Z,liga,Semifinals,playoff,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+635119,2022-06-08,2022-06-08T23:15Z,liga,Semifinals,playoff,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+635123,2022-06-11,2022-06-11T22:00Z,liga,Semifinals,playoff,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+635127,2022-06-15,2022-06-16T01:15Z,liga,Semifinals,playoff,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+626848,2022-07-07,2022-07-08T01:10Z,liga,Clausura,regular,False,Patriotas,La Independencia,Tunja,False,STATUS_FULL_TIME
+626831,2022-07-13,2022-07-14T01:15Z,liga,Clausura,regular,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626826,2022-07-16,2022-07-17T01:10Z,liga,Clausura,regular,False,Internacional de Bogotá,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+626816,2022-07-23,2022-07-23T23:10Z,liga,Clausura,regular,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+635081,2022-07-28,2022-07-29T01:05Z,copa_colombia,Quarterfinals,playoff,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626807,2022-07-31,2022-07-31T21:05Z,liga,Clausura,regular,False,Águilas Doradas,Alberto Grisales,Rionegro,False,STATUS_FULL_TIME
+626798,2022-08-07,2022-08-07T23:10Z,liga,Clausura,regular,True,Once Caldas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626786,2022-08-13,2022-08-14T00:45Z,liga,Clausura,regular,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+635084,2022-08-18,2022-08-19T01:00Z,copa_colombia,Quarterfinals,playoff,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+626777,2022-08-21,2022-08-21T20:30Z,liga,Clausura,regular,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+652199,2022-08-24,2022-08-24T23:00Z,copa_colombia,Semifinals,playoff,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626769,2022-08-28,2022-08-28T23:10Z,liga,Clausura,regular,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626757,2022-09-04,2022-09-04T21:05Z,liga,Clausura,regular,False,Unión Magdalena,Estadio Sierra Nevada,Magdalena,False,STATUS_FULL_TIME
+626746,2022-09-10,2022-09-10T21:05Z,liga,Clausura,regular,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+652201,2022-09-14,2022-09-14T23:00Z,copa_colombia,Semifinals,playoff,False,Unión Magdalena,Estadio Sierra Nevada,Magdalena,False,STATUS_FINAL_PEN
+626736,2022-09-18,2022-09-18T20:30Z,liga,Clausura,regular,False,Deportivo Pasto,Departamental Libertad,Pasto,False,STATUS_FULL_TIME
+626728,2022-09-21,2022-09-22T01:15Z,liga,Clausura,regular,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626716,2022-09-25,2022-09-25T23:10Z,liga,Clausura,regular,False,Alianza FC,Daniel Villa Zapata,Barrancabermeja,False,STATUS_FULL_TIME
+654017,2022-09-28,2022-09-29T01:00Z,copa_colombia,Finals,final,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626704,2022-10-02,2022-10-02T21:05Z,liga,Clausura,regular,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626695,2022-10-09,2022-10-10T00:40Z,liga,Clausura,regular,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+626690,2022-10-13,2022-10-13T23:00Z,liga,Clausura,regular,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626675,2022-10-17,2022-10-17T20:30Z,liga,Clausura,regular,False,Envigado FC,Polideportivo Sur,Envigado,False,STATUS_FULL_TIME
+626664,2022-10-23,2022-10-23T23:10Z,liga,Clausura,regular,True,Cortuluá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+626654,2022-10-30,2022-10-30T21:00Z,liga,Clausura,regular,False,Jaguares de Córdoba,Jaraguay (Municipal de Montería),Montería,False,STATUS_FULL_TIME
+654018,2022-11-02,2022-11-03T01:00Z,copa_colombia,Finals,final,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+656010,2022-11-06,2022-11-07T00:00Z,liga,Playoffs - Semifinals,playoff,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+656015,2022-11-09,2022-11-10T01:20Z,liga,Playoffs - Semifinals,playoff,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+656018,2022-11-13,2022-11-13T21:00Z,liga,Playoffs - Semifinals,playoff,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+656023,2022-11-23,2022-11-23T23:30Z,liga,Playoffs - Semifinals,playoff,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+656027,2022-11-27,2022-11-27T23:00Z,liga,Playoffs - Semifinals,playoff,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+656031,2022-11-30,2022-12-01T01:35Z,liga,Playoffs - Semifinals,playoff,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662214,2023-01-25,2023-01-25T22:20Z,liga,Apertura,regular,False,Águilas Doradas,Alberto Grisales,Rionegro,False,STATUS_FULL_TIME
+662289,2023-01-29,2023-01-30T00:30Z,liga,Apertura,regular,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662292,2023-02-05,2023-02-05T22:30Z,liga,Apertura,regular,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+662303,2023-02-09,2023-02-09T23:05Z,liga,Apertura,regular,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662315,2023-02-18,2023-02-19T01:30Z,liga,Apertura,regular,False,Deportivo Pasto,Departamental Libertad,Pasto,False,STATUS_FULL_TIME
+662330,2023-02-25,2023-02-25T21:00Z,liga,Apertura,regular,True,Internacional de Bogotá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+660082,2023-03-09,2023-03-10T00:00Z,sudamericana,First Stage,regular,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+662352,2023-03-12,2023-03-12T23:10Z,liga,Apertura,regular,True,Envigado FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662357,2023-03-18,2023-03-19T01:30Z,liga,Apertura,regular,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662341,2023-03-23,2023-03-24T01:10Z,liga,Apertura,regular,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+662364,2023-03-26,2023-03-26T20:15Z,liga,Apertura,regular,False,Unión Magdalena,Estadio Sierra Nevada,Magdalena,False,STATUS_FULL_TIME
+662374,2023-04-03,2023-04-04T01:10Z,liga,Apertura,regular,True,Alianza FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662391,2023-04-10,2023-04-10T23:00Z,liga,Apertura,regular,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+662394,2023-04-13,2023-04-14T01:10Z,liga,Apertura,regular,True,Boyacá Chicó FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662403,2023-04-16,2023-04-16T21:10Z,liga,Apertura,regular,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+662420,2023-04-22,2023-04-22T23:20Z,liga,Apertura,regular,True,Jaguares de Córdoba,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662431,2023-04-27,2023-04-27T23:10Z,liga,Apertura,regular,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+662436,2023-04-30,2023-04-30T21:10Z,liga,Apertura,regular,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662451,2023-05-06,2023-05-07T01:25Z,liga,Apertura,regular,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+662460,2023-05-13,2023-05-14T01:30Z,liga,Apertura,regular,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662464,2023-05-17,2023-05-18T00:00Z,liga,Apertura,regular,False,Atlético Huila,Guillermo Plazas Alcid,Neiva,False,STATUS_FULL_TIME
+662666,2023-07-15,2023-07-15T23:10Z,liga,Clausura,regular,True,Águilas Doradas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662672,2023-07-23,2023-07-24T01:10Z,liga,Clausura,regular,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+680416,2023-07-27,2023-07-27T21:00Z,copa_colombia,Round of 16,playoff,False,Cúcuta Deportivo,General Santander,Cúcuta,False,STATUS_FULL_TIME
+662687,2023-07-31,2023-08-01T01:20Z,liga,Clausura,regular,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662688,2023-08-05,2023-08-05T21:00Z,liga,Clausura,regular,False,Unión Magdalena,Armando Maestre Pavajeau,Valledupar,False,STATUS_FULL_TIME
+662700,2023-08-12,2023-08-12T23:20Z,liga,Clausura,regular,True,Deportivo Pasto,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+680418,2023-08-16,2023-08-17T01:30Z,copa_colombia,Round of 16,playoff,True,Cúcuta Deportivo,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662710,2023-08-19,2023-08-20T01:20Z,liga,Clausura,regular,False,Internacional de Bogotá,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+662720,2023-08-23,2023-08-24T01:30Z,liga,Clausura,regular,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662732,2023-08-26,2023-08-26T21:00Z,liga,Clausura,regular,False,Envigado FC,Polideportivo Sur,Envigado,False,STATUS_FULL_TIME
+662744,2023-09-02,2023-09-02T23:10Z,liga,Clausura,regular,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+662750,2023-09-09,2023-09-09T23:10Z,liga,Clausura,regular,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662758,2023-09-14,2023-09-15T01:50Z,liga,Clausura,regular,False,Alianza FC,Daniel Villa Zapata,Barrancabermeja,False,STATUS_FULL_TIME
+662775,2023-09-17,2023-09-17T23:10Z,liga,Clausura,regular,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662779,2023-09-20,2023-09-20T21:00Z,liga,Clausura,regular,False,Boyacá Chicó FC,La Independencia,Tunja,False,STATUS_FULL_TIME
+662793,2023-09-24,2023-09-25T01:20Z,liga,Clausura,regular,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662802,2023-09-29,2023-09-29T23:00Z,liga,Clausura,regular,False,Jaguares de Córdoba,Jaraguay (Municipal de Montería),Montería,False,STATUS_FULL_TIME
+662811,2023-10-06,2023-10-07T01:10Z,liga,Clausura,regular,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662820,2023-10-14,2023-10-15T01:20Z,liga,Clausura,regular,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+662835,2023-10-21,2023-10-22T01:20Z,liga,Clausura,regular,True,Once Caldas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+662845,2023-10-25,2023-10-25T23:10Z,liga,Clausura,regular,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+662855,2023-11-07,2023-11-08T00:30Z,liga,Clausura,regular,True,Atlético Huila,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+690095,2023-11-13,2023-11-14T01:00Z,liga,Playoffs - Semifinals,playoff,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+690097,2023-11-18,2023-11-19T00:30Z,liga,Playoffs - Semifinals,playoff,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+690101,2023-11-25,2023-11-26T00:30Z,liga,Playoffs - Semifinals,playoff,True,Águilas Doradas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+690367,2023-11-29,2023-11-29T23:15Z,liga,Playoffs - Semifinals,playoff,False,Águilas Doradas,Alberto Grisales,Rionegro,False,STATUS_FULL_TIME
+690372,2023-12-02,2023-12-03T01:15Z,liga,Playoffs - Semifinals,playoff,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+690377,2023-12-06,2023-12-07T01:15Z,liga,Playoffs - Semifinals,playoff,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+690703,2023-12-10,2023-12-10T21:00Z,liga,Playoffs - Finals,final,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+690704,2023-12-13,2023-12-14T01:00Z,liga,Playoffs - Finals,final,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FINAL_PEN
+693587,2024-01-21,2024-01-21T23:10Z,liga,Apertura,regular,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693602,2024-01-28,2024-01-28T21:00Z,liga,Apertura,regular,False,Boyacá Chicó FC,La Independencia,Tunja,False,STATUS_FULL_TIME
+693609,2024-02-01,2024-02-02T01:20Z,liga,Apertura,regular,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693620,2024-02-04,2024-02-05T01:20Z,liga,Apertura,regular,False,Alianza FC,Armando Maestre Pavajeau,Valledupar,False,STATUS_FULL_TIME
+693628,2024-02-08,2024-02-08T23:10Z,liga,Apertura,regular,True,Deportivo Pasto,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693640,2024-02-11,2024-02-11T21:00Z,liga,Apertura,regular,False,Fortaleza CEIF,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+693645,2024-02-18,2024-02-19T01:20Z,liga,Apertura,regular,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693657,2024-02-21,2024-02-22T00:45Z,liga,Apertura,regular,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+693670,2024-02-25,2024-02-26T01:30Z,liga,Apertura,regular,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+693677,2024-03-02,2024-03-03T01:20Z,liga,Apertura,regular,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693689,2024-03-08,2024-03-08T23:10Z,liga,Apertura,regular,False,Águilas Doradas,Alberto Grisales,Rionegro,False,STATUS_FULL_TIME
+693699,2024-03-15,2024-03-16T01:10Z,liga,Apertura,regular,True,Jaguares de Córdoba,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693712,2024-03-22,2024-03-22T23:10Z,liga,Apertura,regular,False,Patriotas,La Independencia,Tunja,False,STATUS_FULL_TIME
+693715,2024-03-29,2024-03-30T00:30Z,liga,Apertura,regular,True,Internacional de Bogotá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+701009,2024-04-03,2024-04-03T22:00Z,libertadores,Group Stage,regular,False,Botafogo,Estádio Olímpico Nilton Santos,Rio de Janeiro,False,STATUS_FULL_TIME
+693727,2024-04-06,2024-04-07T01:20Z,liga,Apertura,regular,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+701022,2024-04-09,2024-04-10T02:00Z,libertadores,Group Stage,regular,True,Universitario,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693739,2024-04-13,2024-04-13T23:20Z,liga,Apertura,regular,True,Envigado FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693750,2024-04-17,2024-04-17T23:10Z,liga,Apertura,regular,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+693763,2024-04-20,2024-04-20T23:10Z,liga,Apertura,regular,True,Once Caldas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+701038,2024-04-23,2024-04-24T02:00Z,libertadores,Group Stage,regular,True,Liga de Quito,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+693773,2024-04-28,2024-04-28T22:00Z,liga,Apertura,regular,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+702315,2024-05-04,2024-05-05T00:15Z,liga,Semifinals,playoff,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+701057,2024-05-07,2024-05-08T02:00Z,libertadores,Group Stage,regular,False,Universitario,Estadio Monumental de Lima,Lima,False,STATUS_FULL_TIME
+702318,2024-05-11,2024-05-11T22:15Z,liga,Semifinals,playoff,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+701070,2024-05-14,2024-05-14T22:00Z,libertadores,Group Stage,regular,False,Liga de Quito,Rodrigo Paz Delgado,Quito,False,STATUS_FULL_TIME
+702324,2024-05-19,2024-05-19T22:30Z,liga,Semifinals,playoff,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+702634,2024-05-22,2024-05-23T01:30Z,liga,Semifinals,playoff,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+702635,2024-05-25,2024-05-26T00:30Z,liga,Semifinals,playoff,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+701086,2024-05-28,2024-05-28T22:00Z,libertadores,Group Stage,regular,True,Botafogo,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+702831,2024-06-02,2024-06-02T22:00Z,liga,Semifinals,playoff,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+714412,2024-07-18,2024-07-18T23:00Z,liga,Clausura,regular,False,Atlético Bucaramanga,Estadio Américo Montanini,Bucaramanga,False,STATUS_FULL_TIME
+714421,2024-07-21,2024-07-22T01:00Z,liga,Clausura,regular,True,Boyacá Chicó FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+714238,2024-07-27,2024-07-28T01:20Z,liga,Clausura,regular,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+714249,2024-08-04,2024-08-04T22:45Z,liga,Clausura,regular,True,Alianza FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+712574,2024-08-13,2024-08-14T00:30Z,libertadores,Round of 16,playoff,False,Colo Colo,Estadio Monumental David Arellano,Santiago,False,STATUS_FULL_TIME
+714269,2024-08-17,2024-08-17T23:05Z,liga,Clausura,regular,True,Fortaleza CEIF,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+712581,2024-08-20,2024-08-21T00:30Z,libertadores,Round of 16,playoff,True,Colo Colo,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+714281,2024-08-24,2024-08-25T00:30Z,liga,Clausura,regular,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+714260,2024-08-28,2024-08-29T01:30Z,liga,Clausura,regular,False,Deportivo Pasto,Departamental Libertad,Pasto,False,STATUS_FULL_TIME
+714290,2024-09-01,2024-09-02T00:20Z,liga,Clausura,regular,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+720812,2024-09-11,2024-09-11T23:00Z,copa_colombia,Round of 16,playoff,False,Independiente Medellín,Metropolitano Ciudad de Itagüí,Itagui,False,STATUS_FULL_TIME
+714319,2024-09-22,2024-09-23T01:30Z,liga,Clausura,regular,True,Águilas Doradas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+714307,2024-09-26,2024-09-27T01:30Z,liga,Clausura,regular,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+714331,2024-09-29,2024-09-29T21:10Z,liga,Clausura,regular,False,Jaguares de Córdoba,Jaraguay (Municipal de Montería),Montería,False,STATUS_FULL_TIME
+721536,2024-10-02,2024-10-03T01:00Z,copa_colombia,Round of 16,playoff,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FINAL_PEN
+714340,2024-10-06,2024-10-07T00:20Z,liga,Clausura,regular,True,Patriotas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+714355,2024-10-12,2024-10-12T22:45Z,liga,Clausura,regular,False,Internacional de Bogotá,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+714299,2024-10-20,2024-10-20T22:45Z,liga,Clausura,regular,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+714360,2024-10-27,2024-10-27T23:20Z,liga,Clausura,regular,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+714372,2024-11-02,2024-11-02T21:00Z,liga,Clausura,regular,False,Envigado FC,Polideportivo Sur,Envigado,False,STATUS_FULL_TIME
+714382,2024-11-07,2024-11-07T21:50Z,liga,Clausura,regular,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+714390,2024-11-11,2024-11-11T23:20Z,liga,Clausura,regular,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+714400,2024-11-14,2024-11-15T00:00Z,liga,Clausura,regular,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+723568,2024-11-21,2024-11-22T01:30Z,liga,Playoffs - Semifinals,playoff,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+723681,2024-11-24,2024-11-25T00:20Z,liga,Playoffs - Semifinals,playoff,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+723684,2024-11-27,2024-11-28T01:30Z,liga,Playoffs - Semifinals,playoff,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+723927,2024-12-01,2024-12-01T23:30Z,liga,Playoffs - Semifinals,playoff,True,Once Caldas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+723962,2024-12-04,2024-12-05T01:30Z,liga,Playoffs - Semifinals,playoff,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+724181,2024-12-08,2024-12-08T21:30Z,liga,Playoffs - Semifinals,playoff,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+730316,2025-01-26,2025-01-26T22:10Z,liga,Apertura,regular,True,Deportivo Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730327,2025-02-01,2025-02-02T00:20Z,liga,Apertura,regular,True,Águilas Doradas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730339,2025-02-08,2025-02-08T23:20Z,liga,Apertura,regular,False,Unión Magdalena,Estadio Sierra Nevada,Magdalena,False,STATUS_FULL_TIME
+730347,2025-02-13,2025-02-13T23:30Z,liga,Apertura,regular,True,Once Caldas,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730354,2025-02-18,2025-02-19T01:20Z,liga,Apertura,regular,False,Boyacá Chicó FC,La Independencia,Tunja,False,STATUS_FULL_TIME
+730365,2025-02-24,2025-02-25T00:30Z,liga,Apertura,regular,True,Envigado FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730372,2025-03-01,2025-03-01T20:00Z,liga,Apertura,regular,False,Atlético Bucaramanga,Álvaro Gómez Hurtado,Floridablanca,False,STATUS_FULL_TIME
+726790,2025-03-06,2025-03-07T00:30Z,sudamericana,First Stage,regular,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FINAL_PEN
+730388,2025-03-09,2025-03-09T22:30Z,liga,Apertura,regular,True,Millonarios,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730397,2025-03-16,2025-03-17T01:30Z,liga,Apertura,regular,False,Llaneros FC,Estadio Bello Horizonte - Rey Pele,Villavicencio,False,STATUS_FULL_TIME
+730408,2025-03-26,2025-03-26T23:30Z,liga,Apertura,regular,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730417,2025-03-31,2025-04-01T00:30Z,liga,Apertura,regular,False,Internacional de Bogotá,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+730428,2025-04-06,2025-04-06T23:20Z,liga,Apertura,regular,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730434,2025-04-12,2025-04-12T23:20Z,liga,Apertura,regular,False,Deportivo Pasto,Departamental Libertad,Pasto,False,STATUS_FULL_TIME
+730445,2025-04-15,2025-04-16T01:30Z,liga,Apertura,regular,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+730456,2025-04-19,2025-04-19T23:10Z,liga,Apertura,regular,True,Alianza FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730468,2025-04-26,2025-04-27T01:30Z,liga,Apertura,regular,False,Deportivo Pereira,Hernán Ramirez Villegas,Pereira,False,STATUS_FULL_TIME
+730475,2025-05-03,2025-05-04T01:20Z,liga,Apertura,regular,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730489,2025-05-10,2025-05-11T00:20Z,liga,Apertura,regular,False,Independiente Santa Fe,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+730495,2025-05-16,2025-05-16T23:10Z,liga,Apertura,regular,True,Fortaleza CEIF,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+730504,2025-05-25,2025-05-25T21:00Z,liga,Apertura,regular,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+736069,2025-05-31,2025-05-31T22:30Z,liga,Apertura - Semifinals,playoff,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+736074,2025-06-04,2025-06-05T01:15Z,liga,Apertura - Semifinals,playoff,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+736601,2025-06-08,2025-06-08T23:15Z,liga,Apertura - Semifinals,playoff,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+736604,2025-06-11,2025-06-11T23:15Z,liga,Apertura - Semifinals,playoff,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+736609,2025-06-15,2025-06-16T01:20Z,liga,Apertura - Semifinals,playoff,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+739964,2025-06-19,2025-06-19T21:00Z,liga,Apertura - Semifinals,playoff,False,Deportes Tolima,Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+750582,2025-07-12,2025-07-13T01:30Z,liga,Clausura,regular,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+750589,2025-07-19,2025-07-19T19:00Z,liga,Clausura,regular,False,Águilas Doradas,Alberto Grisales,Rionegro,False,STATUS_FULL_TIME
+750602,2025-07-23,2025-07-23T23:10Z,liga,Clausura,regular,True,Unión Magdalena,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750609,2025-07-26,2025-07-26T23:10Z,liga,Clausura,regular,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+753148,2025-07-29,2025-07-30T00:30Z,copa_colombia,First Round - Second Stage,regular,True,Atlético Huila,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750619,2025-08-02,2025-08-02T21:10Z,liga,Clausura,regular,True,Boyacá Chicó FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+753157,2025-08-06,2025-08-07T00:30Z,copa_colombia,First Round - Second Stage,regular,False,Atlético Huila,Guillermo Plazas Alcid,Neiva,False,STATUS_FINAL_PEN
+750633,2025-08-10,2025-08-10T20:00Z,liga,Clausura,regular,False,Envigado FC,Polideportivo Sur,Envigado,False,STATUS_FULL_TIME
+750644,2025-08-18,2025-08-18T22:15Z,liga,Clausura,regular,True,Atlético Bucaramanga,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750653,2025-08-23,2025-08-24T01:30Z,liga,Clausura,regular,False,Millonarios,Nemesio Camacho (El Campin),Bogota,False,STATUS_FULL_TIME
+757611,2025-08-26,2025-08-26T23:30Z,copa_colombia,Round of 16,playoff,True,Atlético FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750658,2025-08-29,2025-08-29T23:00Z,liga,Clausura,regular,True,Llaneros FC,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+757619,2025-09-02,2025-09-03T00:30Z,copa_colombia,Round of 16,playoff,False,Atlético FC,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+750672,2025-09-06,2025-09-06T23:20Z,liga,Clausura,regular,False,Unión Magdalena,Estadio Sierra Nevada,Magdalena,False,STATUS_FULL_TIME
+750679,2025-09-12,2025-09-13T00:30Z,liga,Clausura,regular,True,Internacional de Bogotá,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750696,2025-09-21,2025-09-21T23:20Z,liga,Clausura,regular,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+750707,2025-09-28,2025-09-29T01:30Z,liga,Clausura,regular,True,Deportivo Pasto,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+758929,2025-10-02,2025-10-03T01:00Z,copa_colombia,Quarterfinals,playoff,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750714,2025-10-05,2025-10-05T22:15Z,liga,Clausura,regular,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750724,2025-10-12,2025-10-12T21:10Z,liga,Clausura,regular,False,Alianza FC,Armando Maestre Pavajeau,Valledupar,False,STATUS_FULL_TIME
+758931,2025-10-15,2025-10-16T01:20Z,copa_colombia,Quarterfinals,playoff,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FINAL_AGT
+750732,2025-10-18,2025-10-18T23:20Z,liga,Clausura,regular,True,Deportivo Pereira,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750738,2025-10-24,2025-10-25T01:10Z,liga,Clausura,regular,False,América de Cali,Francisco Rivera Escobar,"Palmira, Valle Cauca",False,STATUS_FULL_TIME
+750755,2025-10-29,2025-10-29T23:10Z,liga,Clausura,regular,True,Independiente Santa Fe,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+750762,2025-11-08,2025-11-08T21:10Z,liga,Clausura,regular,False,Fortaleza CEIF,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+759733,2025-11-13,2025-11-14T00:00Z,liga,Clausura,regular,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+761125,2025-11-19,2025-11-20T01:30Z,liga,Clausura - Semifinals,playoff,True,Independiente Medellín,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+761130,2025-11-23,2025-11-24T01:00Z,liga,Clausura - Semifinals,playoff,False,América de Cali,Pascual Guerrero,Cali,False,STATUS_FULL_TIME
+761974,2025-11-26,2025-11-27T01:30Z,liga,Clausura - Semifinals,playoff,False,Atlético Nacional,Metropolitano Ciudad de Itagüí,Itagui,False,STATUS_FULL_TIME
+761978,2025-11-30,2025-11-30T23:30Z,liga,Clausura - Semifinals,playoff,True,Atlético Nacional,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+761983,2025-12-04,2025-12-05T01:35Z,liga,Clausura - Semifinals,playoff,True,América de Cali,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+762441,2025-12-08,2025-12-08T22:15Z,liga,Clausura - Semifinals,playoff,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+762528,2025-12-12,2025-12-13T01:00Z,liga,Playoffs - Finals,final,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+762529,2025-12-16,2025-12-17T00:30Z,liga,Playoffs - Finals,final,False,Deportes Tolima,Estadio Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+401843151,2026-01-18,2026-01-18T23:20Z,liga,Apertura,regular,True,Deportes Tolima,Metropolitano Roberto Meléndez,Barranquilla,False,STATUS_FULL_TIME
+401850725,2026-01-25,2026-01-25T23:10Z,liga,Apertura,regular,False,Millonarios,Estadio Nemesio Camacho El Campín,Bogota,False,STATUS_FULL_TIME
+401850746,2026-02-02,2026-02-03T01:30Z,liga,Apertura,regular,False,Deportivo Pereira,Centenario de Armenia,Buenos Aires,False,STATUS_FULL_TIME
+401850754,2026-02-07,2026-02-08T01:30Z,liga,Apertura,regular,True,Boyacá Chicó FC,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401850766,2026-02-12,2026-02-12T23:20Z,liga,Apertura,regular,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+401850777,2026-02-18,2026-02-19T00:30Z,liga,Apertura,regular,True,América de Cali,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401850785,2026-02-22,2026-02-22T21:00Z,liga,Apertura,regular,False,Independiente Santa Fe,Estadio Nemesio Camacho El Campín,Bogota,False,STATUS_FULL_TIME
+401850789,2026-02-28,2026-02-28T23:20Z,liga,Apertura,regular,False,Jaguares de Córdoba,Estadio Jaraguay (Municipal de Montería),Montería,False,STATUS_FULL_TIME
+401850804,2026-03-05,2026-03-06T01:20Z,liga,Apertura,regular,True,Alianza FC,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401850737,2026-03-10,2026-03-11T01:30Z,liga,Apertura,regular,True,Atlético Nacional,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401850817,2026-03-15,2026-03-16T01:30Z,liga,Apertura,regular,True,Fortaleza CEIF,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401850826,2026-03-19,2026-03-20T01:30Z,liga,Apertura,regular,False,Independiente Medellín,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+401850835,2026-03-24,2026-03-24T23:00Z,liga,Apertura,regular,True,Atlético Bucaramanga,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401850843,2026-03-29,2026-03-29T21:10Z,liga,Apertura,regular,False,Internacional de Bogotá,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+401850857,2026-04-03,2026-04-04T01:30Z,liga,Apertura,regular,True,Deportivo Cali,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401865476,2026-04-08,2026-04-09T00:30Z,libertadores,Group Stage,regular,True,Palmeiras,,,False,STATUS_FULL_TIME
+401850865,2026-04-11,2026-04-11T21:00Z,liga,Apertura,regular,False,Águilas Doradas,Estadio Cincuentenario,Medellin,False,STATUS_FULL_TIME
+401865497,2026-04-14,2026-04-14T22:00Z,libertadores,Group Stage,regular,False,Cerro Porteño,Estadio ueno La Nueva Olla,Asunción,False,STATUS_FULL_TIME
+401850875,2026-04-19,2026-04-19T23:20Z,liga,Apertura,regular,True,Llaneros FC,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401850879,2026-04-24,2026-04-24T21:00Z,liga,Apertura,regular,False,Cúcuta Deportivo,General Santander,Cúcuta,False,STATUS_FULL_TIME
+401865514,2026-04-28,2026-04-29T02:00Z,libertadores,Group Stage,regular,False,Sporting Cristal,Estadio Alejandro Villanueva,Lima,False,STATUS_FULL_TIME
+401850896,2026-05-03,2026-05-03T22:45Z,liga,Apertura,regular,True,Deportivo Pasto,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401865526,2026-05-07,2026-05-08T02:00Z,libertadores,Group Stage,regular,True,Cerro Porteño,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401871521,2026-05-10,2026-05-10T23:10Z,liga,Apertura - Quarterfinals,playoff,False,Once Caldas,Palogrande,Manizales,False,STATUS_FULL_TIME
+401871525,2026-05-13,2026-05-14T01:15Z,liga,Apertura - Quarterfinals,playoff,True,Once Caldas,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401872652,2026-05-16,2026-05-17T01:30Z,liga,Apertura - Semifinals,playoff,False,Independiente Santa Fe,Estadio Nemesio Camacho El Campín,Bogota,False,STATUS_FULL_TIME
+401865547,2026-05-20,2026-05-21T02:00Z,libertadores,Group Stage,regular,True,Sporting Cristal,,,False,STATUS_FULL_TIME
+401872654,2026-05-23,2026-05-24T01:30Z,liga,Apertura - Semifinals,playoff,True,Independiente Santa Fe,Romelio Martínez,Barranquilla,False,STATUS_FINAL_PEN
+401865557,2026-05-28,2026-05-28T22:00Z,libertadores,Group Stage,regular,False,Palmeiras,Allianz Parque,Sao Paulo,False,STATUS_FULL_TIME
+401873658,2026-06-02,2026-06-03T00:30Z,liga,Apertura - Finals,final,True,Atlético Nacional,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401873659,2026-06-08,2026-06-08T22:00Z,liga,Apertura - Finals,final,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+401871770,2026-07-22,2026-07-23T00:30Z,copa_colombia,Stage 1B,regular,True,Barranquilla FC,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401877989,2026-07-25,2026-07-26T01:15Z,liga,Clausura,regular,False,Deportes Tolima,Estadio Manuel Murillo Toro,Ibague,False,STATUS_FULL_TIME
+401871773,2026-07-29,2026-07-29T22:30Z,copa_colombia,Stage 1B,regular,False,Barranquilla FC,Romelio Martínez,Barranquilla,False,STATUS_FINAL_PEN
+401878009,2026-08-01,2026-08-02T01:15Z,liga,Clausura,regular,True,Millonarios,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401877888,2026-08-23,2026-08-24T01:15Z,liga,Clausura,regular,True,Once Caldas,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401877855,2026-08-26,2026-08-26T23:20Z,liga,Clausura,regular,False,América de Cali,Estadio Francisco Rivera Escobar,"Palmira, Valle Cauca",False,STATUS_FULL_TIME
+401877963,2026-08-29,2026-08-29T23:30Z,liga,Clausura,regular,True,Independiente Santa Fe,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401877889,2026-09-05,2026-09-06T01:30Z,liga,Clausura,regular,True,Jaguares de Córdoba,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401878007,2026-09-12,2026-09-13T01:20Z,liga,Clausura,regular,False,Alianza FC,Armando Maestre Pavajeau,Valledupar,False,STATUS_FULL_TIME
+401878045,2026-09-20,2026-09-20T19:00Z,liga,Clausura,regular,False,Fortaleza CEIF,Metropolitano de Techo,Bogota,False,STATUS_FULL_TIME
+401878060,2026-09-26,2026-09-27T01:20Z,liga,Clausura,regular,True,Independiente Medellín,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401877865,2026-09-30,2026-10-01T01:00Z,liga,Clausura,regular,False,Atlético Nacional,Atanasio Girardot,Medellin,False,STATUS_FULL_TIME
+401877900,2026-10-04,2026-10-04T23:10Z,liga,Clausura,regular,False,Atlético Bucaramanga,Estadio Alfonso López,Bucaramanga,False,STATUS_FULL_TIME
+401877899,2026-10-10,2026-10-10T23:10Z,liga,Clausura,regular,True,Internacional de Bogotá,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401878008,2026-10-14,2026-10-14T21:30Z,liga,Clausura,regular,True,Deportivo Pereira,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401877905,2026-10-18,2026-10-19T01:10Z,liga,Clausura,regular,False,Deportivo Cali,Deportivo Cali,Cali,False,STATUS_FULL_TIME
+401877773,2026-10-23,2026-10-24T01:10Z,liga,Clausura,regular,True,Águilas Doradas,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401877861,2026-10-27,2026-10-28T01:05Z,liga,Clausura,regular,False,Boyacá Chicó FC,La Independencia,Tunja,False,STATUS_FULL_TIME
+401878071,2026-10-31,2026-10-31T23:00Z,liga,Clausura,regular,False,Llaneros FC,Estadio Bello Horizonte - Rey Pele,Villavicencio,False,STATUS_FULL_TIME
+401877901,2026-11-09,2026-11-10T00:00Z,liga,Clausura,regular,True,Cúcuta Deportivo,Romelio Martínez,Barranquilla,False,STATUS_FULL_TIME
+401878034,2026-11-12,2026-11-12T23:00Z,liga,Clausura,regular,False,Deportivo Pasto,Departamental Libertad,Pasto,False,STATUS_FULL_TIME

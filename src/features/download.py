@@ -5,6 +5,11 @@ Fuentes verificadas el 2026-12-13 (documentación vigente revisada ese día):
 - Open-Meteo Previous Model Runs API (pronósticos archivados por días de anticipación), CC BY 4.0.
 - DANE, Encuesta Mensual de Comercio, índices empalmados 2013-2026.
 - martj42/international_results (resultados de selecciones), CC0 1.0.
+- ESPN, API pública de calendarios (site.api.espn.com), partidos del Atlético Junior 2019-2026:
+  liga, Copa Colombia, Libertadores y Sudamericana. No tiene documentación ni licencia
+  declarada: se guardan solo hechos de calendario (fecha, rival, condición, fase y estadio),
+  no el JSON original (D35).
+- OpenStreetMap (Overpass), estadios de Barranquilla, ODbL.
 
 Si una descarga falla, el script se detiene con el error: no se inventan datos de reemplazo.
 """
@@ -12,9 +17,13 @@ Si una descarga falla, el script se detiene con el error: no se inventan datos d
 from __future__ import annotations
 
 import argparse
+import json
+import re
 import sys
+import time
 from pathlib import Path
 
+import pandas as pd
 import requests
 
 from src.config import ROOT
@@ -136,6 +145,122 @@ def download_football_results() -> Path:
     return out
 
 
+JUNIOR_ESPN_ID = 4815
+JUNIOR_COMPETITIONS = {
+    "col.1": "liga",
+    "col.copa": "copa_colombia",
+    "conmebol.libertadores": "libertadores",
+    "conmebol.sudamericana": "sudamericana",
+}
+JUNIOR_SEASONS = range(2019, 2027)
+ESPN_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/{league}/teams/{team}/schedule"
+
+
+def classify_stage(stage: str) -> str:
+    """final / playoff / regular a partir del nombre de fase de ESPN.
+    Ojo: «Finalización» es el nombre del segundo torneo del año, no una final."""
+    suffix = stage.split(" - ", 1)[1] if " - " in stage else stage
+    if re.search(r"\bFinals?\b", suffix):
+        return "final"
+    if re.search(r"Quadrangular|Semifinal|Quarterfinal|Playoff|Round of|Knockout", suffix):
+        return "playoff"
+    return "regular"
+
+
+def parse_junior_events(payload: dict, competition: str) -> list[dict]:
+    rows = []
+    for ev in payload.get("events", []):
+        comp = ev["competitions"][0]
+        me = next(c for c in comp["competitors"] if c["team"]["id"] == str(JUNIOR_ESPN_ID))
+        rival = next(c for c in comp["competitors"] if c["team"]["id"] != str(JUNIOR_ESPN_ID))
+        venue = comp.get("venue", {})
+        stage = (ev.get("seasonType") or {}).get("name", "")
+        status = ((comp.get("status") or {}).get("type") or {}).get("name", "")
+        rows.append(
+            {
+                "espn_event_id": ev["id"],
+                "kickoff_utc": ev["date"],
+                "competition": competition,
+                "stage": stage,
+                "stage_class": classify_stage(stage),
+                "home": me["homeAway"] == "home",
+                "opponent": rival["team"]["displayName"],
+                "venue": venue.get("fullName", ""),
+                "venue_city": (venue.get("address") or {}).get("city", ""),
+                "neutral_site": bool(comp.get("neutralSite", False)),
+                "status": status,
+            }
+        )
+    return rows
+
+
+def download_junior_matches() -> Path:
+    rows = []
+    for league, competition in JUNIOR_COMPETITIONS.items():
+        for season in JUNIOR_SEASONS:
+            url = ESPN_URL.format(league=league, team=JUNIOR_ESPN_ID)
+            payload = _get(url, {"season": season}, timeout=60).json()
+            rows += parse_junior_events(payload, competition)
+            time.sleep(0.5)
+    df = pd.DataFrame(rows).drop_duplicates("espn_event_id")
+    ts = pd.to_datetime(df["kickoff_utc"], utc=True).dt.tz_convert(TZ)
+    df.insert(1, "date_local", ts.dt.strftime("%Y-%m-%d"))
+    df = df.sort_values(["kickoff_utc", "espn_event_id"]).reset_index(drop=True)
+    out = RAW / "calendar" / "junior_matches.csv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(out, index=False, lineterminator="\n")
+    write_meta(
+        out,
+        url=ESPN_URL.format(
+            league="{col.1|col.copa|conmebol.libertadores|conmebol.sudamericana}",
+            team=JUNIOR_ESPN_ID,
+        )
+        + "?season={2019..2026}",
+        license=(
+            "Sin licencia declarada (API pública no documentada de ESPN). Se guardan solo hechos "
+            "de calendario, no el contenido original."
+        ),
+        source="ESPN, calendario del Atlético Junior (team id 4815)",
+        notes=(
+            "Fecha local America/Bogota. stage_class: final, playoff (cuadrangulares, "
+            "semifinales, cuartos) o regular. Las finales de liga se verifican contra Wikipedia "
+            "en tests/test_features_phase1.py."
+        ),
+    )
+    return out
+
+
+STADIUMS = {  # OSM: estadios donde el Junior juega de local en Barranquilla
+    "Metropolitano Roberto Meléndez": ("way", 201775192),
+    "Romelio Martínez": ("way", 201777372),
+}
+
+
+def download_stadiums() -> Path:
+    url = "https://overpass-api.de/api/interpreter"
+    ids = ",".join(str(i) for _, i in STADIUMS.values())
+    query = f"[out:json];way(id:{ids});out center tags;"
+    for attempt in range(5):
+        resp = requests.post(
+            url, data={"data": query}, timeout=120, headers={"User-Agent": USER_AGENT}
+        )
+        if resp.status_code not in (429, 502, 503, 504):
+            break
+        time.sleep(10 * 2**attempt)
+    resp.raise_for_status()
+    json.loads(resp.content)  # falla si Overpass devolvió una página de error
+    out = RAW / "geo" / "osm_estadios.json"
+    out.write_bytes(resp.content)
+    write_meta(
+        out,
+        url=url + "?data=" + query,
+        license="ODbL 1.0 - © OpenStreetMap contributors",
+        source="OpenStreetMap vía Overpass API",
+        notes="Centro de los estadios del Junior; ubica la localidad de cada partido de local.",
+    )
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--end-date", default="2026-12-06", help="último día de clima (yyyy-mm-dd)")
@@ -146,6 +271,8 @@ def main(argv: list[str] | None = None) -> int:
         ("pronóstico archivado", lambda: download_weather_forecast_archive(args.end_date)),
         ("DANE EMC", download_dane_emc),
         ("partidos de selecciones", download_football_results),
+        ("partidos del Junior", download_junior_matches),
+        ("estadios (OSM)", download_stadiums),
     ]
     for label, fn in steps:
         path = fn()
