@@ -11,7 +11,7 @@ endif
 # Si existe el entorno virtual se usa; si no (por ejemplo en CI), el python del sistema.
 PY ?= $(if $(wildcard $(VENV_PY)),$(VENV_PY),python)
 
-.PHONY: help venv install lint test download exog data generate train export dashboard clean
+.PHONY: help venv install lint test download exog data generate notebooks train export dashboard clean
 
 help:
 	@echo "Objetivos disponibles:"
@@ -22,7 +22,8 @@ help:
 	@echo "  make download   descarga datos públicos a data/raw (Fase 1)"
 	@echo "  make exog       construye tablas exógenas y gráficos QC desde data/raw"
 	@echo "  make data       download + exog"
-	@echo "  make generate   genera ventas sintéticas (Fase 2, pendiente)"
+	@echo "  make generate   calibra con el DANE y genera ventas sintéticas (Fase 2)"
+	@echo "  make notebooks  ejecuta los notebooks y guarda sus salidas"
 	@echo "  make train      entrena y evalúa modelos (Fases 4-7, pendiente)"
 	@echo "  make export     escribe outputs/handoff (Fase 10, pendiente)"
 	@echo "  make dashboard  construye el dashboard (Fase 11, pendiente)"
@@ -52,9 +53,16 @@ exog:
 
 data: download exog
 
+generate:
+	$(PY) -X utf8 -m src.generator.calibration
+	$(PY) -X utf8 -m src.generator.simulate
+
+notebooks:
+	$(PY) -m jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb
+
 # Los objetivos siguientes fallan a propósito hasta que su fase esté implementada,
 # para que nadie crea que produjeron algo.
-generate train export dashboard:
+train export dashboard:
 	@echo "make $@: pendiente, ver docs/plan.md." && exit 1
 
 clean:
