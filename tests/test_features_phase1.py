@@ -124,6 +124,7 @@ RAW_FILES = [
     "weather/openmeteo_previous_runs_hourly.json",
     "dane/anex-EMC-SeriesIndiceEmpalmados-sep2026.xlsx",
     "calendar/international_results.csv",
+    "geo/osm_localidades.json",
 ]
 
 
@@ -134,3 +135,36 @@ def test_raw_files_have_provenance(rel):
     for key in ("url", "license", "downloaded_at_utc", "sha256"):
         assert meta.get(key), f"{rel}: falta {key}"
     assert meta["sha256"] == sha256_of(path), f"{rel} fue modificado después de descargarse"
+
+
+# ---------- Geografía ----------
+GHSL_TIF = ROOT / "data" / "external" / "ghsl"
+
+
+def test_localidades_polygons():
+    from src.features.geography import load_localidades
+
+    polys = load_localidades()
+    assert set(polys) == {
+        "riomar", "norte_centro_historico", "suroccidente", "suroriente", "metropolitana",
+    }  # fmt: skip
+    for zone, poly in polys.items():
+        assert poly.is_valid and poly.area > 0, zone
+    # Las localidades no se solapan (tolerancia por bordes compartidos).
+    zones = list(polys.values())
+    for i in range(len(zones)):
+        for j in range(i + 1, len(zones)):
+            assert zones[i].intersection(zones[j]).area < 1e-6
+
+
+@pytest.mark.skipif(
+    not any(GHSL_TIF.glob("*.tif")), reason="GHSL no descargado (make download); no va en git"
+)
+def test_population_matches_census_order_of_magnitude():
+    from src.features.geography import load_localidades, population_grid
+
+    grid = population_grid(load_localidades())
+    total = grid["pop"].sum()
+    # Censo DANE 2018 ajustado: 1.206.319 (ASIS Barranquilla 2023, MinSalud). Margen ±15 %.
+    assert 0.85 * 1_206_319 < total < 1.15 * 1_206_319
+    assert grid["zone_id"].nunique() == 5

@@ -118,7 +118,23 @@ def main() -> int:
     ax.set_title("Semanas con eventos de calendario por año")
     _save(fig, "qc_05_calendario.png", SRC_CAL)
 
-    print(f"5 figuras en {FIG.relative_to(ROOT)}")
+    # 6. Población por localidad (GHSL) dentro de los polígonos de OSM
+    grid_path = PROCESSED / "population_grid.parquet"
+    if grid_path.exists():
+        g = pd.read_parquet(grid_path)
+        fig, ax = plt.subplots(figsize=(7, 7))
+        for zone, gz in g.groupby("zone_id"):
+            ax.scatter(gz["lon"], gz["lat"], s=gz["pop"] / 40, alpha=0.5, label=zone)
+        ax.set_aspect("equal")
+        ax.legend(markerscale=3, fontsize=8)
+        ax.set_title("Población 2020 por celda de ~90 m, por localidad")
+        _save(
+            fig,
+            "qc_06_poblacion_localidades.png",
+            "Fuente: JRC GHS-POP R2023A (CC BY 4.0); localidades: OpenStreetMap (ODbL).",
+        )
+
+    print(f"figuras en {FIG.relative_to(ROOT)}")
     return 0
 
 
