@@ -18,3 +18,15 @@ Cada decisión de diseño con alternativas razonables queda aquí, con fecha y m
 | D10 | Coherencia jerárquica exigida en media/P50; P10 y P90 de zona salen de sumar trayectorias, no de sumar cuantiles | Sumar cuantiles | Los cuantiles no son aditivos; sumar P90 de tiendas sobreestima el P90 de zona |
 | D11 | Partidos: lista manual con fuente por fila; sin fuente citable, solo escenario | Fuente automática | No se conoce fuente abierta confiable |
 | D12 | Ubicación de tiendas con OpenStreetMap (ODbL) | Google Places | Los términos de Places no permiten almacenar los datos |
+
+## 2026-12-13: Fase 1
+
+| # | Decisión | Alternativa descartada | Motivo |
+|---|---|---|---|
+| D13 | Clima observado: Open-Meteo ERA5, 1981-2026 | Estación del IDEAM | API documentada, licencia CC BY 4.0 y 45 años para climatología |
+| D14 | Pronóstico real solo para el horizonte de 1 semana (Previous Runs API, desde 2024); para 2 a 8 semanas se usa climatología calculada solo con el pasado | Ruido artificial | No existe pronóstico meteorológico útil a más de unas 2 semanas; antes de 2024 no hay archivo. En la Fase 7, los errores reales de 2024-2026 se remuestrean para los años anteriores |
+| D15 | Carnaval por regla litúrgica, con excepciones reales 2021 (virtual) y 2022 (aplazado al 26-29 de marzo) | Solo la regla | La regla habría marcado un Carnaval que no ocurrió |
+| D16 | El puente se asigna a la semana de su sábado | Marcar todos sus días | Un puente con festivo en lunes partía en dos semanas y marcaba el 41 % de las semanas |
+| D17 | Partidos: Selección Colombia (CC0), con columna aparte para partidos oficiales; Junior excluido | Lista manual del Junior | No hay fuente abierta citable para el Junior |
+| D18 | Índice DANE de bebidas alcohólicas y tabaco (nacional) para la forma estacional | Google Trends | Fuente oficial; Trends no tiene API oficial |
+| D19 | Datos crudos en git con su `.meta.json` y hash | Solo script de descarga | Son ~7 MB; garantizan reproducibilidad si una fuente cambia |
