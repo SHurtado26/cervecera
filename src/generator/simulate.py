@@ -6,6 +6,7 @@ Modelo de demanda por tienda i y semana t (log-lineal, binomial negativa):
 
     log μ_it = base_i + tendencia·años_t + Fourier(día del año)
                + Σ_k β_k,tipo(i) · x_kt                      (efectos de config/generator.yaml)
+               + β_local · partido_Junior_de_local_en_la_localidad(i)_t   (scope venue_zone)
                + γ · exceso_calor_t²  + δ · lluvia_t·carnaval_t (mala especificación, D27)
                + 0 · placebo_t                                (variable sin efecto)
     demanda_it ~ BinomialNegativa(media μ_it, dispersión r_tipo)
@@ -53,6 +54,10 @@ def weekly_drivers(cfg: dict) -> pd.DataFrame:
     out["quincena"] = w["quincena_week"].astype(float)
     out["match"] = w["official_match_week"].astype(float)
     out["december"] = w["december_week"].astype(float)
+    out["junior_match"] = w["junior_match_week"].astype(float)
+    out["junior_final"] = w["junior_final_week"].astype(float)
+    for zone in cfg["zones"]:
+        out[f"junior_home_{zone}"] = w[f"junior_home_{zone}"].astype(float)
     out["years"] = (out["week_start"] - start).dt.days / 365.25
     out["doy_mid"] = (out["week_start"] + pd.Timedelta(days=3)).dt.day_of_year
     return out
@@ -67,6 +72,9 @@ EFFECT_DRIVER = {
     "quincena": "quincena",
     "match": "match",
     "december": "december",
+    "junior_match": "junior_match",
+    "junior_final": "junior_final",
+    "junior_home": "junior_home_{zone}",
 }
 
 
@@ -74,14 +82,16 @@ def true_effects(cfg: dict) -> pd.DataFrame:
     """β verdaderos por efecto y tipo de tienda: β = ln(1 + effect_pct · multiplicador)."""
     rows = []
     for name, eff in cfg["effects"].items():
-        for stype in cfg["store_types"]:
+        zones = cfg["zones"] if eff.get("scope") == "venue_zone" else ["todas"]
+        for stype, zone in ((t, z) for t in cfg["store_types"] for z in zones):
             mult = cfg["heterogeneity"].get(stype, {}).get(name, 1.0)
             pct = eff["effect_pct"] * mult
             rows.append(
                 {
                     "effect": name,
                     "store_type": stype,
-                    "driver": EFFECT_DRIVER[name],
+                    "zone": zone,
+                    "driver": EFFECT_DRIVER[name].format(zone=zone),
                     "unit": "por °C sobre el umbral" if name == "heat" else "semana con el evento",
                     "effect_pct_config": eff["effect_pct"],
                     "multiplier": mult,
@@ -99,6 +109,7 @@ def true_effects(cfg: dict) -> pd.DataFrame:
                     {
                         "effect": "heat_squared",
                         "store_type": stype,
+                        "zone": "todas",
                         "driver": "heat_excess_c^2",
                         "unit": "por (°C sobre el umbral)^2",
                         "effect_pct_config": ms["heat_quadratic_pct"],
@@ -113,6 +124,7 @@ def true_effects(cfg: dict) -> pd.DataFrame:
                 {
                     "effect": "rain_x_carnaval",
                     "store_type": stype,
+                    "zone": "todas",
                     "driver": "rain*carnaval",
                     "unit": "semana de Carnaval lluviosa",
                     "effect_pct_config": ms["rain_x_carnaval"],
@@ -128,6 +140,7 @@ def true_effects(cfg: dict) -> pd.DataFrame:
             {
                 "effect": "placebo",
                 "store_type": stype,
+                "zone": "todas",
                 "driver": cfg["placebo"]["name"],
                 "unit": "por desviación estándar",
                 "effect_pct_config": cfg["placebo"]["effect_pct"],
@@ -162,8 +175,13 @@ def log_mu(
     x["rain*carnaval"] = x["rain"] * x["carnaval"]
     x[cfg["placebo"]["name"]] = placebo
 
+    s_zone = stores["zone_id"].to_numpy() if "zone_id" in stores else None
     for _, e in effects.iterrows():
         mask = s_type == e["store_type"]
+        if e.get("zone", "todas") != "todas":
+            if s_zone is None:
+                continue
+            mask = mask & (s_zone == e["zone"])
         out[mask, :] += e["beta_log"] * x[e["driver"]][None, :]
     return out
 

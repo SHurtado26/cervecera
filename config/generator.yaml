@@ -69,7 +69,20 @@ effects:
     status: supuesto_simulacion
     source: pendiente_calibracion
   match:
-    effect_pct: 0.10            # D23: partido oficial de la Selección (sin amistosos ni Junior)
+    effect_pct: 0.10            # D23: partido oficial de la Selección (sin amistosos)
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  junior_match:
+    effect_pct: 0.06            # D35: semana con partido del Junior (cualquier torneo, local o visitante)
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  junior_final:
+    effect_pct: 0.15            # D35: semana de final (liga o Copa Colombia); se suma al anterior
+    status: supuesto_simulacion
+    source: pendiente_calibracion
+  junior_home:
+    effect_pct: 0.08            # D35: partido de local; solo en la localidad del estadio (OSM)
+    scope: venue_zone
     status: supuesto_simulacion
     source: pendiente_calibracion
   december:
@@ -79,7 +92,7 @@ effects:
 
 # Respuesta distinta por tipo de tienda: multiplica effect_pct.
 heterogeneity:
-  estadero: { carnaval: 1.5, match: 2.0, holiday: 1.3 }
+  estadero: { carnaval: 1.5, match: 2.0, holiday: 1.3, junior_match: 2.0, junior_final: 1.5 }
   minimercado: { heat: 1.2 }
   barrio: {}
 

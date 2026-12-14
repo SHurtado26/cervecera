@@ -65,6 +65,8 @@ def validate_generator(cfg: dict[str, Any]) -> None:
                 raise ValueError(f"el efecto '{name}' no tiene '{key}'")
         if eff["effect_pct"] <= -1:
             raise ValueError(f"el efecto '{name}' implica demanda negativa")
+        if eff.get("scope", "all") not in ("all", "venue_zone"):
+            raise ValueError(f"el efecto '{name}' tiene un scope desconocido: {eff['scope']}")
 
     for stype, mult in cfg["heterogeneity"].items():
         if stype not in cfg["store_types"]:
