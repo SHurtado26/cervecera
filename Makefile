@@ -1,0 +1,48 @@
+# Makefile del proyecto cervecera.
+# Uso: make help
+# En Windows funciona con GNU make (winget install ezwinports.make) y Git Bash.
+
+ifeq ($(OS),Windows_NT)
+  VENV_PY := .venv/Scripts/python.exe
+else
+  VENV_PY := .venv/bin/python
+endif
+
+# Si existe el entorno virtual se usa; si no (por ejemplo en CI), el python del sistema.
+PY ?= $(if $(wildcard $(VENV_PY)),$(VENV_PY),python)
+
+.PHONY: help venv install lint test data generate train export dashboard clean
+
+help:
+	@echo "Objetivos disponibles:"
+	@echo "  make venv       crea el entorno virtual .venv"
+	@echo "  make install    instala el paquete con dependencias de desarrollo"
+	@echo "  make lint       revisa estilo con ruff"
+	@echo "  make test       corre las pruebas con pytest"
+	@echo "  make data       descarga datos públicos (Fase 1, pendiente)"
+	@echo "  make generate   genera ventas sintéticas (Fase 2, pendiente)"
+	@echo "  make train      entrena y evalúa modelos (Fases 4-7, pendiente)"
+	@echo "  make export     escribe outputs/handoff (Fase 10, pendiente)"
+	@echo "  make dashboard  construye el dashboard (Fase 11, pendiente)"
+	@echo "  make clean      borra datos derivados regenerables"
+
+venv:
+	python -m venv .venv
+
+install:
+	$(PY) -m pip install --upgrade pip
+	$(PY) -m pip install -e ".[dev]"
+
+lint:
+	$(PY) -m ruff check src tests
+
+test:
+	$(PY) -m pytest
+
+# Los objetivos siguientes fallan a propósito hasta que su fase esté implementada,
+# para que nadie crea que produjeron algo.
+data generate train export dashboard:
+	@echo "make $@: pendiente, ver docs/plan.md." && exit 1
+
+clean:
+	$(PY) -c "import pathlib, shutil; [shutil.rmtree(p) if p.is_dir() else p.unlink() for d in ('data/synthetic', 'data/processed') for p in pathlib.Path(d).iterdir() if p.name != '.gitkeep']"
