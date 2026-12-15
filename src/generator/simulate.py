@@ -59,7 +59,7 @@ def weekly_drivers(cfg: dict) -> pd.DataFrame:
     for zone in cfg["zones"]:
         out[f"junior_home_{zone}"] = w[f"junior_home_{zone}"].astype(float)
     out["years"] = (out["week_start"] - start).dt.days / 365.25
-    out["doy_mid"] = (out["week_start"] + pd.Timedelta(days=3)).dt.day_of_year
+    out["doy_mid"] = (out["week_start"] + pd.to_timedelta(3, unit="D")).dt.day_of_year
     return out
 
 
