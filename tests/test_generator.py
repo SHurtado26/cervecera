@@ -66,10 +66,15 @@ def test_mean_responds_exactly_to_each_effect(cfg, effect):
 
 
 def test_heterogeneity_is_applied(cfg):
-    eff = true_effects(cfg).set_index(["effect", "store_type"])
-    assert eff.loc[("carnaval", "estadero"), "effect_pct_true"] == pytest.approx(0.30 * 1.5)
-    assert eff.loc[("carnaval", "barrio"), "effect_pct_true"] == pytest.approx(0.30)
-    assert eff.loc[("match", "estadero"), "effect_pct_true"] == pytest.approx(0.10 * 2.0)
+    eff = true_effects(cfg)
+
+    def pct(effect, stype):  # junior_home tiene una fila por localidad: el índice no es único
+        sel = (eff["effect"] == effect) & (eff["store_type"] == stype)
+        return eff.loc[sel, "effect_pct_true"].item()
+
+    assert pct("carnaval", "estadero") == pytest.approx(0.30 * 1.5)
+    assert pct("carnaval", "barrio") == pytest.approx(0.30)
+    assert pct("match", "estadero") == pytest.approx(0.10 * 2.0)
 
 
 def test_placebo_has_no_effect(cfg):
