@@ -67,6 +67,7 @@ y `jupyter-book build .`.
 - [01 · Datos públicos de Barranquilla](notebooks/01_datos_publicos.ipynb): clima, pronóstico archivado, calendario, DANE y población.
 - [02 · Generador con verdad conocida](notebooks/02_generador.ipynb): efectos verdaderos, tiendas, ventas y agotados (sintético).
 - [03 · Análisis exploratorio](notebooks/03_eda.ipynb): ventas por zona, temporada, clima, eventos y agotados, y cuánto se aleja la lectura descriptiva de la verdad (sintético).
+- [04 · Modelos base](notebooks/04_modelos_base.ipynb): seis modelos simples evaluados con origen móvil sobre 2025; el mejor es la vara del [pre-registro](PREREGISTRO.md) (sintético).
 
 ## Plan y decisiones
 

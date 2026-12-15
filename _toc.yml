@@ -5,3 +5,4 @@ chapters:
   - file: notebooks/01_datos_publicos
   - file: notebooks/02_generador
   - file: notebooks/03_eda
+  - file: notebooks/04_modelos_base

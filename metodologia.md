@@ -41,8 +41,8 @@ Cada archivo descargado guarda su URL, licencia, fecha y huella (`sha256`), y un
 | 0 | Repositorio, entorno, pruebas automáticas, configuración | Terminada |
 | 1 | Datos públicos: clima, pronóstico archivado, calendario, DANE, población | Terminada |
 | 2 | Generador con verdad conocida, agotados, trampas y calibración | Terminada |
-| 3 | Análisis exploratorio | En revisión |
-| 4 | Modelos base y pre-registro | Pendiente |
+| 3 | Análisis exploratorio | Terminada |
+| 4 | Modelos base y pre-registro | En revisión |
 | 5 | Pronóstico por cuantiles, calibración conformal, corrección de agotados | Pendiente |
 | 6 | Coherencia tienda → zona → ciudad | Pendiente |
 | 7 | Validación con origen móvil, recuperación de efectos, sensibilidad; réplica sobre Favorita (datos reales) | Pendiente |
