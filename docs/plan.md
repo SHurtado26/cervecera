@@ -14,9 +14,9 @@ Mejoras de credibilidad aprobadas el 2026-12-13 (numeración de la propuesta ori
 | 0 | Repositorio, entorno, Makefile, pre-commit, CI, configuración | | 2–3 | terminada |
 | 1 | Clima (observado y pronóstico archivado), calendario, Carnaval, partidos, población por localidad, tiendas OSM, índice DANE | 2, 3, 4 | 8–10 | terminada |
 | 2 | Generador con verdad conocida, censura, mala especificación, placebo, calibración | 2, 6 | 8–10 | terminada |
-| 3 | EDA narrativo | | 3–4 | en revisión |
-| 4 | Modelos base: estacional ingenuo, media móvil estacional, ETS, AutoARIMA/AutoETS, Chronos opcional | 8 | 4–6 | pendiente |
-| 4b | Pre-registro de hipótesis y umbrales (commit antes de entrenar) | 5 | 1–2 | pendiente |
+| 3 | EDA narrativo | | 3–4 | terminada |
+| 4 | Modelos base: semana anterior, media de 4 semanas, estacional ingenuo, media estacional, AutoETS, AutoTheta (AutoARIMA descartado, D38) | 8 | 4–6 | en revisión |
+| 4b | Pre-registro de hipótesis y umbrales (commit antes de entrenar) | 5 | 1–2 | terminada |
 | 5 | GBM por cuantiles, conformal, NB estructural, corrección de censura | | 8–10 | pendiente |
 | 6 | Jerarquía y reconciliación por trayectorias muestrales | | 4–5 | pendiente |
 | 7 | Origen móvil, Diebold-Mariano con Holm, recuperación de efectos, sensibilidad | 6, 7 | 8–10 | pendiente |
