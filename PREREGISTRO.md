@@ -15,7 +15,7 @@ Fecha: 2026-12-14. Autor: Santiago Hurtado Jiménez.
 | Validación | Origen móvil con ventana creciente, mínimo 156 semanas de entrenamiento, 12 orígenes cada 4 semanas, horizontes 1 a 8. Los 12 orígenes son los **últimos** posibles: cubren 2025 | `config/experiment.yaml`, `src/evaluation/rolling.py` |
 | Información disponible en el origen | Solo semanas anteriores al origen. El clima de la semana pronosticada entra como **pronóstico archivado**; el observado solo como cota superior aparte | `config/features.yaml` |
 | Niveles | Tienda (300 series), localidad (5) y ciudad (1) | — |
-| Métrica principal | Pérdida pinball promedio de P10, P50 y P90 contra la **venta observada**, a nivel tienda, horizontes 1 a 4 | `src/evaluation/metrics.py` |
+| Métrica principal | Pérdida pinball promedio de P10, P50 y P90 contra la **venta observada**, a nivel tienda, horizontes 1 a 4 (**horizontes 1 a 8 desde la enmienda 1**, ver al final) | `src/evaluation/metrics.py` |
 | Métricas secundarias | WAPE del P50, cobertura y ancho del intervalo P10-P90, sesgo del P50 frente a la **demanda verdadera** (solo posible por ser sintético) | — |
 | Modelo base de referencia | El mejor de los modelos base de la Fase 4 según la métrica principal | `outputs/baselines/` |
 | Prueba de significancia | Diebold-Mariano por localidad y horizonte, corrección de Holm, α = 0,05 | `config/experiment.yaml` |
@@ -42,4 +42,33 @@ Fecha: 2026-12-14. Autor: Santiago Hurtado Jiménez.
 
 ## Enmiendas
 
-Ninguna.
+### Enmienda 1 (2026-12-16): la métrica principal pasa a horizontes 1 a 8
+
+**Qué cambia.** La métrica principal y la vara de H1 se calculan con los horizontes **1 a 8**
+en vez de 1 a 4. Todo lo demás queda igual: pinball promedio de P10, P50 y P90, por tienda,
+contra la venta observada, 12 orígenes de 2025.
+
+**Por qué.** El último origen es el 2025-11-10. Con horizontes 1 a 4 la evaluación termina el
+2025-12-01 y solo ve **una** de las cuatro semanas de temporada decembrina; con 1 a 8 entran las
+cuatro. Diciembre es la semana de mayor venta y la de mayor sesgo, así que una métrica que casi no
+lo ve no responde la pregunta del proyecto.
+
+**Cuándo se decidió.** Después de ver los resultados de los **modelos base** (Fase 4) y **antes**
+de entrenar cualquier modelo de la Fase 5. El problema se detectó al contar las semanas de
+diciembre en la evaluación, no al comparar modelos.
+
+**Efecto sobre la vara.** Con horizontes 1 a 8 cambia el mejor modelo base:
+
+| Métrica | Mejor modelo base | Pinball por tienda | Umbral de H1 (10 % menos) |
+|---|---|---|---|
+| Original: horizontes 1 a 4 | AutoETS | 3,576 | 3,218 |
+| **Enmienda 1: horizontes 1 a 8** | **AutoTheta** | **3,761** | **3,385** |
+
+AutoTheta gana en pinball aunque su rango P10-P90 cubre solo el 70 % de los casos (la meta es
+80 %); AutoETS cubre el 81 % con pinball 3,793. La vara es la pinball, como se pre-registró.
+
+**Cómo se reporta.** H1 se reporta **con las dos métricas**: se cumple según la enmienda si el
+modelo de la Fase 5 queda por debajo de 3,385 en horizontes 1 a 8 con Diebold-Mariano
+significativo en al menos 3 de las 5 localidades; y se dice también si se cumple según la métrica
+original (por debajo de 3,218 en horizontes 1 a 4). Si los dos resultados no coinciden, se dice.
+H2 (cobertura en cada horizonte del 1 al 8) no cambia.
