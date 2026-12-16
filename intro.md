@@ -44,8 +44,8 @@ Cada tabla y gráfico indica si su dato es sintético o real.
 - **El Junior se nota donde juega.** Cuando es local en el Metropolitano, la localidad Metropolitana pasa de 15,9 % a 16,9 % de la venta de la ciudad. Pero como juega casi tres de cada cuatro semanas, una lectura simple no ve el efecto de que juegue: se confunde con el nivel normal de venta.
 - **Los agotados esconden demanda justo en los picos.** El 12,7 % de las semanas una tienda vende todo lo que tenía; en Carnaval, el 23,7 %. La venta registrada deja por fuera el 4,5 % de la demanda de la red y el 9,1 % en Carnaval.
 - **Mirar solo la venta engaña.** Una lectura descriptiva acierta qué eventos importan, pero subestima diciembre en 17 puntos y el partido del Junior en 7, y sobreestima los eventos que coinciden con otros en 2 a 7 puntos. Corregir eso es el trabajo de los modelos.
-- **Los modelos simples ya dan una vara concreta.** En 2025 el mejor modelo base (AutoETS) se equivoca en 3,58 cajas de pérdida pinball por tienda y semana, 7,2 % menos que la práctica actual de pedir la media de 4 semanas. El modelo de la Fase 5 debe bajar de 3,22 para cumplir la hipótesis pre-registrada.
-- **Diciembre es donde todos fallan.** El mejor modelo base pronostica 43 % menos que la demanda verdadera de diciembre: aprende de ventas recortadas por agotados y repite el recorte.
+- **Los modelos simples ya dan una vara concreta.** En 2025, a 1-8 semanas, el mejor modelo base (AutoTheta) se equivoca en 3,76 cajas de pérdida pinball por tienda y semana, 7,6 % menos que la práctica actual de pedir la media de 4 semanas. El modelo de la Fase 5 debe bajar de 3,39 para cumplir la hipótesis pre-registrada (con la métrica original, a 1-4 semanas, de 3,22).
+- **Diciembre es donde todos fallan.** Frente a la demanda verdadera de diciembre, AutoTheta se queda 23 % corto y AutoETS 43 %: aprenden de ventas recortadas por agotados y repiten el recorte.
 - **Una tienda varía 38 % de una semana a otra** aun sin eventos: un solo número no basta para despachar, hace falta un rango y una regla de decisión.
 
 Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en los capítulos 2, 3 y 4.
