@@ -183,48 +183,71 @@ def run(levels_models: dict[str, list[str]] | None = None) -> pd.DataFrame:
     return pd.concat(rows, ignore_index=True)
 
 
+H_GROUPS = {"1-8": (1, 8), "1-4": (1, 4), "5-8": (5, 8)}
+# Métrica principal: horizontes 1 a 8 (enmienda 1 del pre-registro, 2026-12-16).
+# La original, horizontes 1 a 4, se sigue reportando.
+MAIN_H, ORIGINAL_H = "1-8", "1-4"
+
+
 def metrics_table(fc: pd.DataFrame) -> pd.DataFrame:
     """Métricas por nivel, modelo y grupo de horizontes, contra lo observado y la verdad."""
-    fc = fc.assign(h_group=np.where(fc["horizon"] <= 4, "1-4", "5-8"))
     out = []
-    for keys, g in fc.groupby(["level", "model", "h_group"]):
-        for target, col in (("venta_observada", "y_obs"), ("demanda_verdadera", "y_true")):
-            out.append({**dict(zip(["level", "model", "horizons"], keys, strict=True)),
-                        "target": target, **summarize(g, col)})  # fmt: skip
+    for name, (lo, hi) in H_GROUPS.items():
+        sub = fc[fc["horizon"].between(lo, hi)]
+        for (level, model), g in sub.groupby(["level", "model"]):
+            for target, col in (("venta_observada", "y_obs"), ("demanda_verdadera", "y_true")):
+                out.append({"level": level, "model": model, "horizons": name,
+                            "target": target, **summarize(g, col)})  # fmt: skip
     return pd.DataFrame(out)
 
 
-def main() -> int:
-    t0 = time.time()
-    fc = run()
-    OUT.mkdir(parents=True, exist_ok=True)
-    fc.to_parquet(OUT / "forecasts.parquet", index=False)
+def write_metrics(fc: pd.DataFrame) -> pd.DataFrame:
+    """Escribe metrics.csv y registra la métrica principal y la original en experiments.csv."""
     m = metrics_table(fc)
     m.to_csv(OUT / "metrics.csv", index=False, float_format="%.6f", lineterminator="\n")
-    # Registro de experimentos: métrica principal del pre-registro.
-    main_rows = m[(m["level"] == "tienda") & (m["horizons"] == "1-4")]
-    main_rows = main_rows[main_rows["target"] == "venta_observada"]
-    log = pd.DataFrame(
-        {
-            "run_id": [f"fase4-{r.model}" for r in main_rows.itertuples()],
-            "date": pd.Timestamp.now().strftime("%Y-%m-%d"),
-            "phase": 4,
-            "model": main_rows["model"].to_numpy(),
-            "params": "ver src/models/baselines.py",
-            "data_version": load_generator_hash(),
-            "config_hash": config_hash("experiment"),
-            "metric": "pinball_tienda_h1-4",
-            "value": main_rows["pinball"].round(4).to_numpy(),
-            "notes": "venta observada; 12 orígenes de 2025",
-        }
-    )
+    logs = []
+    for h, tag in ((MAIN_H, "principal (enmienda 1)"), (ORIGINAL_H, "original del pre-registro")):
+        sel = (m["level"] == "tienda") & (m["horizons"] == h) & (m["target"] == "venta_observada")
+        rows = m[sel]
+        logs.append(
+            pd.DataFrame(
+                {
+                    "run_id": [f"fase4-{r.model}-h{h}" for r in rows.itertuples()],
+                    "date": pd.Timestamp.now().strftime("%Y-%m-%d"),
+                    "phase": 4,
+                    "model": rows["model"].to_numpy(),
+                    "params": "ver src/models/baselines.py",
+                    "data_version": load_generator_hash(),
+                    "config_hash": config_hash("experiment"),
+                    "metric": f"pinball_tienda_h{h}",
+                    "value": rows["pinball"].round(4).to_numpy(),
+                    "notes": f"{tag}; venta observada; 12 orígenes de 2025",
+                }
+            )
+        )
     exp = ROOT / "outputs" / "experiments.csv"
     prev = pd.read_csv(exp)
     prev = prev[~prev["run_id"].astype(str).str.startswith("fase4-")]
-    out = pd.concat([prev, log], ignore_index=True) if len(prev) else log
+    out = pd.concat([prev, *logs], ignore_index=True) if len(prev) else pd.concat(logs)
     out.to_csv(exp, index=False, lineterminator="\n")
+    return m
+
+
+def main() -> int:
+    """`--metrics-only` recalcula las métricas desde forecasts.parquet sin reentrenar."""
+    t0 = time.time()
+    OUT.mkdir(parents=True, exist_ok=True)
+    if "--metrics-only" in sys.argv:
+        fc = pd.read_parquet(OUT / "forecasts.parquet")
+    else:
+        fc = run()
+        fc.to_parquet(OUT / "forecasts.parquet", index=False)
+    m = write_metrics(fc)
     print(f"listo en {time.time() - t0:.0f} s")
-    print(main_rows.sort_values("pinball")[["model", "pinball", "wape", "coverage_80"]].to_string())
+    for h in (MAIN_H, ORIGINAL_H):
+        r = m[(m["level"] == "tienda") & (m["horizons"] == h) & (m["target"] == "venta_observada")]
+        print(f"horizontes {h}:")
+        print(r.sort_values("pinball")[["model", "pinball", "wape", "coverage_80"]].to_string())
     return 0
 
 

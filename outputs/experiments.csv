@@ -1,7 +1,13 @@
 run_id,date,phase,model,params,data_version,config_hash,metric,value,notes
-fase4-auto_ets,2026-12-14,4,auto_ets,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.5759,venta observada; 12 orígenes de 2025
-fase4-auto_theta,2026-12-14,4,auto_theta,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.643,venta observada; 12 orígenes de 2025
-fase4-ma4,2026-12-14,4,ma4,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.8537,venta observada; 12 orígenes de 2025
-fase4-naive,2026-12-14,4,naive,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,4.4557,venta observada; 12 orígenes de 2025
-fase4-seasonal_mean,2026-12-14,4,seasonal_mean,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.7001,venta observada; 12 orígenes de 2025
-fase4-seasonal_naive,2026-12-14,4,seasonal_naive,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,4.4955,venta observada; 12 orígenes de 2025
+fase4-auto_ets-h1-8,2026-12-16,4,auto_ets,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.7933,principal (enmienda 1); venta observada; 12 orígenes de 2025
+fase4-auto_theta-h1-8,2026-12-16,4,auto_theta,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.7613,principal (enmienda 1); venta observada; 12 orígenes de 2025
+fase4-ma4-h1-8,2026-12-16,4,ma4,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,4.0716,principal (enmienda 1); venta observada; 12 orígenes de 2025
+fase4-naive-h1-8,2026-12-16,4,naive,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,4.6442,principal (enmienda 1); venta observada; 12 orígenes de 2025
+fase4-seasonal_mean-h1-8,2026-12-16,4,seasonal_mean,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.7741,principal (enmienda 1); venta observada; 12 orígenes de 2025
+fase4-seasonal_naive-h1-8,2026-12-16,4,seasonal_naive,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,4.5798,principal (enmienda 1); venta observada; 12 orígenes de 2025
+fase4-auto_ets-h1-4,2026-12-16,4,auto_ets,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.5759,original del pre-registro; venta observada; 12 orígenes de 2025
+fase4-auto_theta-h1-4,2026-12-16,4,auto_theta,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.643,original del pre-registro; venta observada; 12 orígenes de 2025
+fase4-ma4-h1-4,2026-12-16,4,ma4,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.8537,original del pre-registro; venta observada; 12 orígenes de 2025
+fase4-naive-h1-4,2026-12-16,4,naive,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,4.4557,original del pre-registro; venta observada; 12 orígenes de 2025
+fase4-seasonal_mean-h1-4,2026-12-16,4,seasonal_mean,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.7001,original del pre-registro; venta observada; 12 orígenes de 2025
+fase4-seasonal_naive-h1-4,2026-12-16,4,seasonal_naive,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,4.4955,original del pre-registro; venta observada; 12 orígenes de 2025

@@ -62,7 +62,7 @@ baselines:
 	$(PY) -X utf8 -m src.models.baselines
 
 notebooks:
-	$(PY) -m jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb
+	$(PY) -m nbconvert --to notebook --execute --inplace notebooks/*.ipynb
 
 # Los objetivos siguientes fallan a propósito hasta que su fase esté implementada,
 # para que nadie crea que produjeron algo.
