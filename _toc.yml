@@ -6,3 +6,4 @@ chapters:
   - file: notebooks/02_generador
   - file: notebooks/03_eda
   - file: notebooks/04_modelos_base
+  - file: notebooks/05_cuantiles

@@ -46,9 +46,11 @@ Cada tabla y gráfico indica si su dato es sintético o real.
 - **Mirar solo la venta engaña.** Una lectura descriptiva acierta qué eventos importan, pero subestima diciembre en 17 puntos y el partido del Junior en 7, y sobreestima los eventos que coinciden con otros en 2 a 7 puntos. Corregir eso es el trabajo de los modelos.
 - **Los modelos simples ya dan una vara concreta.** En 2025, a 1-8 semanas, el mejor modelo base (AutoTheta) se equivoca en 3,76 cajas de pérdida pinball por tienda y semana, 7,6 % menos que la práctica actual de pedir la media de 4 semanas. El modelo de la Fase 5 debe bajar de 3,39 para cumplir la hipótesis pre-registrada (con la métrica original, a 1-4 semanas, de 3,22).
 - **Diciembre es donde todos fallan.** Frente a la demanda verdadera de diciembre, AutoTheta se queda 23 % corto y AutoETS 43 %: aprenden de ventas recortadas por agotados y repiten el recorte.
+- **El pronóstico por cuantiles supera la vara (preliminar).** LightGBM con calibración conformal se equivoca en 3,26 cajas de pinball por tienda a 1-8 semanas: 13 % menos que el mejor modelo base y 20 % menos que la práctica actual. Su rango P10-P90 acierta entre 79 % y 81 % de las veces en cada horizonte, como se prometió. Falta la prueba de Diebold-Mariano (Fase 7).
+- **Corregir los agotados recupera la demanda escondida.** Una binomial negativa censurada recupera el 98 % de la demanda de las semanas agotadas (la venta registrada solo muestra el 80 %) y con ella el sesgo en Carnaval y diciembre baja 53 %. En Carnaval solo, baja 38 %.
 - **Una tienda varía 38 % de una semana a otra** aun sin eventos: un solo número no basta para despachar, hace falta un rango y una regla de decisión.
 
-Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en los capítulos 2, 3 y 4.
+Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en los capítulos 2 a 5.
 :::
 
 ## Contenido
@@ -60,7 +62,7 @@ Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en 
 | [2. Generador con verdad conocida](notebooks/02_generador.ipynb) | Completado |
 | [3. Análisis exploratorio](notebooks/03_eda.ipynb) | Completado |
 | [4. Modelos base](notebooks/04_modelos_base.ipynb) | Completado |
-| 5. Pronóstico probabilístico y corrección de agotados | Pendiente |
+| [5. Pronóstico por cuantiles y corrección de agotados](notebooks/05_cuantiles.ipynb) | Completado |
 | 6. Tiendas, zonas y ciudad: pronósticos coherentes | Pendiente |
 | 7. Validación con origen móvil | Pendiente |
 | 8. Cuánto despachar: regla de decisión | Pendiente |
