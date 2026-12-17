@@ -17,8 +17,8 @@ Mejoras de credibilidad aprobadas el 2026-12-13 (numeración de la propuesta ori
 | 3 | EDA narrativo | | 3–4 | terminada |
 | 4 | Modelos base: semana anterior, media de 4 semanas, estacional ingenuo, media estacional, AutoETS, AutoTheta (AutoARIMA descartado, D38) | 8 | 4–6 | terminada |
 | 4b | Pre-registro de hipótesis y umbrales (commit antes de entrenar) | 5 | 1–2 | terminada |
-| 5 | GBM por cuantiles, conformal, NB estructural, corrección de censura | | 8–10 | en revisión |
-| 6 | Jerarquía y reconciliación por trayectorias muestrales | | 4–5 | pendiente |
+| 5 | GBM por cuantiles, conformal, NB estructural, corrección de censura | | 8–10 | terminada |
+| 6 | Jerarquía y reconciliación por trayectorias muestrales (cópula empírica + choque común) | | 4–5 | en revisión |
 | 7 | Origen móvil, Diebold-Mariano con Holm, recuperación de efectos, sensibilidad | 6, 7 | 8–10 | pendiente |
 | 7b | Mismo pipeline sobre Favorita (licores, vino y cerveza) | 1 | 6–8 | pendiente |
 | 8 | Newsvendor y comparación de políticas | | 3–4 | pendiente |

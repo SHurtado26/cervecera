@@ -85,3 +85,11 @@ Cada decisión de diseño con alternativas razonables queda aquí, con fecha y m
 | D47 | LightGBM global por cuantil y horizonte, con el objetivo dividido por el nivel de la tienda (media de 13 semanas + 1); hiperparámetros fijos en `config/models.yaml`, sin ajuste sobre 2025 | Un modelo por tienda; ajuste de hiperparámetros por validación | 300 tiendas con 7 años no alcanzan para modelos por tienda; ajustar hiperparámetros mirando 2025 contaminaría la evaluación pre-registrada |
 | D48 | Calibración conformal por cuantiles (CQR): se entrena hasta 26 semanas antes del origen y esas 26 semanas calibran el rango por horizonte | Conformal con los errores de orígenes anteriores | Funciona desde el primer origen y las 26 semanas ya están observadas en el origen; cuesta entrenar con medio año menos de historia |
 | D49 | Se usa la API nativa de LightGBM (`lgb.train`) | Envoltura `LGBMRegressor` | La envoltura no detectaba scikit-learn de forma intermitente en Windows |
+
+## 2026-12-17: Fase 6, coherencia tienda → localidad → ciudad
+
+| # | Decisión | Alternativa descartada | Motivo |
+|---|---|---|---|
+| D50 | Escenarios conjuntos con cópula empírica: cada tienda se vuelve una distribución completa interpolando P10-P50-P90 (colas con la pendiente vecina, piso en cero) y la dependencia sale de los PIT de las 26 semanas de calibración, en los 8 horizontes (208 escenarios). Localidad y ciudad son la suma de cada escenario. Decisión del autor | MinT sobre el P50 con rangos calibrados por nivel; sumar cuantiles | Coherencia por construcción y escenarios reutilizables en las Fases 8 y 9. La Fase 5 se volvió a correr para guardar los pronósticos de calibración; sus métricas salieron idénticas |
+| D51 | Choque común: cada escenario se multiplica por exp(σ·z), z normal común a las tiendas; σ es el menor valor (grilla de 0,5 %) con el que la ciudad cubre al menos 80 % en las semanas de calibración, dejando fuera cada fecha al simularla. Decisión del autor | Conformal por nivel; dejar la cópula sola | Sin él la ciudad cubría 67 % en 2025. Con él, 73 %: mejora pero no llega a 80 %, y se reporta así. σ quedó entre 1 % y 3 % |
+| D52 | Los contrastes "tiendas independientes" y "suma de cuantiles" se calculan y se muestran siempre | Mostrar solo el modelo elegido | Hacen visible por qué importa la dependencia: 45 % y 100 % de cobertura en la ciudad |
