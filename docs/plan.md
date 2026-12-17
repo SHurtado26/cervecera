@@ -19,9 +19,9 @@ Mejoras de credibilidad aprobadas el 2026-12-13 (numeración de la propuesta ori
 | 4b | Pre-registro de hipótesis y umbrales (commit antes de entrenar) | 5 | 1–2 | terminada |
 | 5 | GBM por cuantiles, conformal, NB estructural, corrección de censura | | 8–10 | terminada |
 | 6 | Jerarquía y reconciliación por trayectorias muestrales (cópula empírica + choque común) | | 4–5 | terminada |
-| 7 | Origen móvil, Diebold-Mariano con Holm, recuperación de efectos, sensibilidad | 6, 7 | 8–10 | en revisión |
+| 7 | Origen móvil, Diebold-Mariano con Holm, recuperación de efectos, sensibilidad | 6, 7 | 8–10 | terminada (sin 7b) |
 | 7b | Mismo pipeline sobre Favorita (licores, vino y cerveza) | 1 | 6–8 | pendiente |
-| 8 | Newsvendor y comparación de políticas | | 3–4 | pendiente |
+| 8 | Newsvendor y comparación de políticas a igual fill rate | | 3–4 | en revisión |
 | 9 | Escenarios Monte Carlo con probabilidades derivadas del clima histórico | 9 | 4–5 | pendiente |
 | 10 | Contrato, INTERFACE.md, test_contract y lector consumidor en CI | 12 | 4–5 | pendiente |
 | 11 | Dashboard HTML/SVG | | 5–6 | pendiente |

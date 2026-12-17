@@ -102,3 +102,12 @@ Cada decisión de diseño con alternativas razonables queda aquí, con fecha y m
 | D54 | Intervalos de los efectos con errores estándar agrupados por semana (sándwich), efecto fijo de tienda perfilado; ajuste con las 365 semanas y el partido de local del Junior abierto por localidad | Errores que suponen independencia; bootstrap | Con datos reales las tiendas comparten choques semanales. Aquí salen casi iguales a los ingenuos. El bootstrap con 300 tiendas × 365 semanas costaría horas |
 | D55 | H7 en h = 1, todas las semanas con pronóstico archivado (102), reentrenando cada 4 semanas; se agrega una tercera versión «solo normal» | Solo los 12 orígenes de 2025 | El pre-registro pide las semanas de 2024-2025 con pronóstico. La tercera versión mide lo que aporta el pronóstico frente a la normal climatológica |
 | D56 | Sensibilidad con 5 escenarios (efectos ×0,5 y ×1,5, agotados 5 % y 25 %, ruido ×1,5), un supuesto a la vez, misma semilla, 6 de los 12 orígenes (índices impares: incluyen Carnaval y diciembre); AutoTheta y media de 4 semanas como base. Decisión del autor | 3 escenarios con 12 orígenes; solo agotados | Cubre las dos dudas principales (tamaño de los efectos y de los agotados) en ~2,5 h de cómputo |
+
+## 2026-12-17: Fase 8, regla de despacho
+
+| # | Decisión | Alternativa descartada | Motivo |
+|---|---|---|---|
+| D57 | Costos en unidades relativas: sobrante = 1, faltante = r; base r = 4 (τ* = 0,8), sensibilidad con r = 2, 3, 4, 6, 9. Decisión del autor | Pesos con fuentes públicas; sin costos | No inventa precios y muestra dónde cambiaría la conclusión. Queda marcado como supuesto |
+| D58 | Igualar el servicio por fill rate (demanda atendida ÷ demanda verdadera). Decisión del autor | Semanas sin agotado | Pesa cuántas cajas faltan, no solo si faltó alguna |
+| D59 | Pronósticos a h = 1 para las 52 semanas de 2025, reentrenando NB y LightGBM cada 4 semanas con el mismo esquema conformal de la Fase 5 | Usar los 12 orígenes de la evaluación | A h = 1 esos orígenes dan 12 semanas y ninguna de diciembre; el despacho se decide una semana antes |
+| D60 | La práctica actual usa k = 1,68, el factor con que el generador fijó el inventario; además se compara contra su mejor k elegido mirando 2025, y la regla usa τ = r/(1+r) sin ajustar | Comparar solo contra k = 1,68 | Una comparación justa le da a la práctica actual su mejor versión posible, aunque en la realidad ese k no se conoce de antemano. El intervalo del ahorro sale de remuestrear semanas completas |
