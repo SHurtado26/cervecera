@@ -11,13 +11,13 @@ fase4-ma4-h1-4,2026-12-16,4,ma4,ver src/models/baselines.py,53ba6371c6ff,c8be681
 fase4-naive-h1-4,2026-12-16,4,naive,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,4.4557,original del pre-registro; venta observada; 12 orígenes de 2025
 fase4-seasonal_mean-h1-4,2026-12-16,4,seasonal_mean,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.7001,original del pre-registro; venta observada; 12 orígenes de 2025
 fase4-seasonal_naive-h1-4,2026-12-16,4,seasonal_naive,ver src/models/baselines.py,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,4.4955,original del pre-registro; venta observada; 12 orígenes de 2025
-fase5-lgbm_demanda-h1-8,2026-12-16,5,lgbm_demanda,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.3214,venta observada; 12 orígenes de 2025
-fase5-lgbm_demanda_cqr-h1-8,2026-12-16,5,lgbm_demanda_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.3276,venta observada; 12 orígenes de 2025
-fase5-lgbm_venta-h1-8,2026-12-16,5,lgbm_venta,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.2568,venta observada; 12 orígenes de 2025
-fase5-lgbm_venta_cqr-h1-8,2026-12-16,5,lgbm_venta_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.2554,venta observada; 12 orígenes de 2025
-fase5-nb_estructural-h1-8,2026-12-16,5,nb_estructural,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.2466,venta observada; 12 orígenes de 2025
-fase5-lgbm_demanda-h1-4,2026-12-16,5,lgbm_demanda,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.2471,venta observada; 12 orígenes de 2025
-fase5-lgbm_demanda_cqr-h1-4,2026-12-16,5,lgbm_demanda_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.2541,venta observada; 12 orígenes de 2025
-fase5-lgbm_venta-h1-4,2026-12-16,5,lgbm_venta,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1834,venta observada; 12 orígenes de 2025
-fase5-lgbm_venta_cqr-h1-4,2026-12-16,5,lgbm_venta_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1822,venta observada; 12 orígenes de 2025
-fase5-nb_estructural-h1-4,2026-12-16,5,nb_estructural,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1926,venta observada; 12 orígenes de 2025
+fase5-lgbm_demanda-h1-8,2026-12-17,5,lgbm_demanda,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.3214,venta observada; 12 orígenes de 2025
+fase5-lgbm_demanda_cqr-h1-8,2026-12-17,5,lgbm_demanda_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.3276,venta observada; 12 orígenes de 2025
+fase5-lgbm_venta-h1-8,2026-12-17,5,lgbm_venta,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.2568,venta observada; 12 orígenes de 2025
+fase5-lgbm_venta_cqr-h1-8,2026-12-17,5,lgbm_venta_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.2554,venta observada; 12 orígenes de 2025
+fase5-nb_estructural-h1-8,2026-12-17,5,nb_estructural,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-8,3.2466,venta observada; 12 orígenes de 2025
+fase5-lgbm_demanda-h1-4,2026-12-17,5,lgbm_demanda,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.2471,venta observada; 12 orígenes de 2025
+fase5-lgbm_demanda_cqr-h1-4,2026-12-17,5,lgbm_demanda_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.2541,venta observada; 12 orígenes de 2025
+fase5-lgbm_venta-h1-4,2026-12-17,5,lgbm_venta,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1834,venta observada; 12 orígenes de 2025
+fase5-lgbm_venta_cqr-h1-4,2026-12-17,5,lgbm_venta_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1822,venta observada; 12 orígenes de 2025
+fase5-nb_estructural-h1-4,2026-12-17,5,nb_estructural,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1926,venta observada; 12 orígenes de 2025

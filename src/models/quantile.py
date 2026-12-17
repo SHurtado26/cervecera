@@ -80,16 +80,25 @@ def fit_predict(train: pd.DataFrame, target: str, pred: list[pd.DataFrame], feat
     return outs
 
 
-def cqr(cal_q: np.ndarray, cal_y: np.ndarray, test_q: np.ndarray, coverage: float) -> np.ndarray:
-    """Ajuste conformal del rango P10-P90; el P50 no cambia."""
+def cqr_shift(cal_q: np.ndarray, cal_y: np.ndarray, coverage: float) -> float:
+    """Q de la calibración conformal por cuantiles (Romano et al. 2019)."""
     e = np.maximum(cal_q[:, 0] - cal_y, cal_y - cal_q[:, 2])
     n = len(e)
     level = min(1.0, np.ceil((n + 1) * coverage) / n)
-    q = np.quantile(e, level, method="higher")
-    out = test_q.copy()
-    out[:, 0] = np.clip(test_q[:, 0] - q, 0, None)
-    out[:, 2] = test_q[:, 2] + q
+    return float(np.quantile(e, level, method="higher"))
+
+
+def apply_shift(q: np.ndarray, shift: float) -> np.ndarray:
+    """Ensancha (o estrecha) el rango P10-P90 en shift; el P50 no cambia."""
+    out = q.copy()
+    out[:, 0] = np.clip(q[:, 0] - shift, 0, None)
+    out[:, 2] = q[:, 2] + shift
     return out
+
+
+def cqr(cal_q: np.ndarray, cal_y: np.ndarray, test_q: np.ndarray, coverage: float) -> np.ndarray:
+    """Ajuste conformal del rango P10-P90; el P50 no cambia."""
+    return apply_shift(test_q, cqr_shift(cal_q, cal_y, coverage))
 
 
 def future_design(X_past, cols, W, stype, t: int, h: int) -> np.ndarray:
@@ -117,7 +126,7 @@ def future_design(X_past, cols, W, stype, t: int, h: int) -> np.ndarray:
     return x
 
 
-def run() -> tuple[pd.DataFrame, pd.DataFrame]:
+def run() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     cfg, mcfg = load_config("experiment"), load_config("models")
     horizons, cov = cfg["horizons"], cfg["calibration"]["nominal_coverage"]
     stores, m = load_sales()
@@ -130,7 +139,7 @@ def run() -> tuple[pd.DataFrame, pd.DataFrame]:
     origins = rolling_origins(weeks, cfg)
     seed = cfg["seed"]
     cal_weeks = mcfg["conformal"]["calibration_weeks"]
-    rows, coefs = [], []
+    rows, coefs, cal_out = [], [], []
     for k, origin in enumerate(origins):
         t0 = time.time()
         o = weeks.get_loc(origin)
@@ -169,7 +178,20 @@ def run() -> tuple[pd.DataFrame, pd.DataFrame]:
                     fit_rows, target, [cal_rows, test], feats,
                     lambda tau, s=run_seed: lgbm_params(mcfg, tau, s),
                 )  # fmt: skip
-                adj = cqr(cal_q, cal_rows[target].to_numpy(float), test_q, cov)
+                cal_y = cal_rows[target].to_numpy(float)
+                shift = cqr_shift(cal_q, cal_y, cov)
+                adj = apply_shift(test_q, shift)
+                # Pronósticos de las semanas de calibración con el mismo ajuste conformal: la
+                # Fase 6 los usa para saber cómo fallan juntas las tiendas (cópula empírica).
+                cal_adj = apply_shift(cal_q, shift)
+                cal_out.append(pd.DataFrame({
+                    "origin": origin, "horizon": h, "model": name + "_cqr",
+                    "store_id": cal_rows["store_id"].to_numpy(),
+                    "week_start": cal_rows["week_start"].to_numpy(),
+                    "q10": cal_adj[:, 0], "q50": cal_adj[:, 1], "q90": cal_adj[:, 2],
+                    "y_obs": cal_rows["sales"].to_numpy(float),
+                    "y_target": cal_y,
+                }))  # fmt: skip
                 for suffix, q in (("", test_q), ("_cqr", adj)):
                     qd = {"q10": q[:, 0], "q50": q[:, 1], "q90": q[:, 2]}
                     rows.append(pd.DataFrame({**base, "model": name + suffix, **qd}))
@@ -181,7 +203,7 @@ def run() -> tuple[pd.DataFrame, pd.DataFrame]:
                                       "q10": q10[0], "q50": q50[0], "q90": q90[0]}))  # fmt: skip
         print(f"origen {k + 1:2d}/12 {origin.date()}  {time.time() - t0:6.1f} s", flush=True)
     fc = pd.concat(rows, ignore_index=True)
-    return fc, pd.concat(coefs, ignore_index=True)
+    return fc, pd.concat(coefs, ignore_index=True), pd.concat(cal_out, ignore_index=True)
 
 
 def write_outputs(fc: pd.DataFrame) -> pd.DataFrame:
@@ -216,8 +238,9 @@ def main() -> int:
     if "--metrics-only" in sys.argv:
         fc = pd.read_parquet(OUT / "forecasts.parquet")
     else:
-        fc, coefs = run()
+        fc, coefs, cal = run()
         fc.to_parquet(OUT / "forecasts.parquet", index=False)
+        cal.to_parquet(OUT / "calibration_forecasts.parquet", index=False)
         coefs.to_csv(OUT / "nb_coefs.csv", index=False, float_format="%.6f", lineterminator="\n")
     m = write_outputs(fc)
     print(f"listo en {time.time() - t0:.0f} s")
