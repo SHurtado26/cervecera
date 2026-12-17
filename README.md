@@ -1,6 +1,6 @@
 # Cervecera: pronóstico probabilístico de demanda y reposición en Barranquilla
 
-> **Estado: Fase 5 (pronóstico por cuantiles, en revisión).** Los resultados de modelos son preliminares hasta la validación de la Fase 7. Ninguna cifra de este
+> **Estado: Fase 6 (coherencia tienda-localidad-ciudad, en revisión).** Los resultados de modelos son preliminares hasta la validación de la Fase 7. Ninguna cifra de este
 > repositorio debe leerse como resultado hasta que aparezca en la sección «Resultados»,
 > generada por código del propio repositorio.
 
@@ -69,6 +69,7 @@ y `jupyter-book build .`.
 - [03 · Análisis exploratorio](notebooks/03_eda.ipynb): ventas por zona, temporada, clima, eventos y agotados, y cuánto se aleja la lectura descriptiva de la verdad (sintético).
 - [04 · Modelos base](notebooks/04_modelos_base.ipynb): seis modelos simples evaluados con origen móvil sobre 2025; el mejor es la vara del [pre-registro](PREREGISTRO.md) (sintético).
 - [05 · Pronóstico por cuantiles](notebooks/05_cuantiles.ipynb): LightGBM por cuantiles con calibración conformal y corrección de agotados por binomial negativa censurada (sintético).
+- [06 · Tiendas, localidades y ciudad](notebooks/06_jerarquia.ipynb): escenarios conjuntos de las 300 tiendas con cópula empírica y choque común; localidad y ciudad cuadran por construcción (sintético).
 
 ## Plan y decisiones
 

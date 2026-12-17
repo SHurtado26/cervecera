@@ -7,3 +7,4 @@ chapters:
   - file: notebooks/03_eda
   - file: notebooks/04_modelos_base
   - file: notebooks/05_cuantiles
+  - file: notebooks/06_jerarquia

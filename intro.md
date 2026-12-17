@@ -48,9 +48,10 @@ Cada tabla y gráfico indica si su dato es sintético o real.
 - **Diciembre es donde todos fallan.** Frente a la demanda verdadera de diciembre, AutoTheta se queda 23 % corto y AutoETS 43 %: aprenden de ventas recortadas por agotados y repiten el recorte.
 - **El pronóstico por cuantiles supera la vara (preliminar).** LightGBM con calibración conformal se equivoca en 3,26 cajas de pinball por tienda a 1-8 semanas: 13 % menos que el mejor modelo base y 20 % menos que la práctica actual. Su rango P10-P90 acierta entre 79 % y 81 % de las veces en cada horizonte, como se prometió. Falta la prueba de Diebold-Mariano (Fase 7).
 - **Corregir los agotados recupera la demanda escondida.** Una binomial negativa censurada recupera el 98 % de la demanda de las semanas agotadas (la venta registrada solo muestra el 80 %) y con ella el sesgo en Carnaval y diciembre baja 53 %. En Carnaval solo, baja 38 %.
+- **Sumar desde las tiendas pronostica mejor la ciudad, pero su rango se confía de más.** Con 208 escenarios conjuntos de las 300 tiendas, tienda, localidad y ciudad cuadran por construcción, y el error de la ciudad es 54 % menor que pronosticarla directamente con AutoETS. Pero su rango P10-P90 acierta el 73 % de las semanas, no el 80 %.
 - **Una tienda varía 38 % de una semana a otra** aun sin eventos: un solo número no basta para despachar, hace falta un rango y una regla de decisión.
 
-Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en los capítulos 2 a 5.
+Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en los capítulos 2 a 6.
 :::
 
 ## Contenido
@@ -63,7 +64,7 @@ Todas estas cifras salen de los **datos sintéticos** (capa B) y se calculan en 
 | [3. Análisis exploratorio](notebooks/03_eda.ipynb) | Completado |
 | [4. Modelos base](notebooks/04_modelos_base.ipynb) | Completado |
 | [5. Pronóstico por cuantiles y corrección de agotados](notebooks/05_cuantiles.ipynb) | Completado |
-| 6. Tiendas, zonas y ciudad: pronósticos coherentes | Pendiente |
+| [6. Tiendas, localidades y ciudad: pronósticos que suman](notebooks/06_jerarquia.ipynb) | Completado |
 | 7. Validación con origen móvil | Pendiente |
 | 8. Cuánto despachar: regla de decisión | Pendiente |
 | 9. Escenarios | Pendiente |
