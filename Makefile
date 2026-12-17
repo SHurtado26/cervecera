@@ -11,7 +11,7 @@ endif
 # Si existe el entorno virtual se usa; si no (por ejemplo en CI), el python del sistema.
 PY ?= $(if $(wildcard $(VENV_PY)),$(VENV_PY),python)
 
-.PHONY: help venv install lint test download exog data generate baselines quantile notebooks train export dashboard clean
+.PHONY: help venv install lint test download exog data generate baselines quantile hierarchy notebooks train export dashboard clean
 
 help:
 	@echo "Objetivos disponibles:"
@@ -25,8 +25,9 @@ help:
 	@echo "  make generate   calibra con el DANE y genera ventas sintéticas (Fase 2)"
 	@echo "  make baselines  evalúa los modelos base con origen móvil (Fase 4)"
 	@echo "  make quantile   cuantiles, conformal y corrección de agotados (Fase 5)"
+	@echo "  make hierarchy  escenarios coherentes tienda-localidad-ciudad (Fase 6)"
 	@echo "  make notebooks  ejecuta los notebooks y guarda sus salidas"
-	@echo "  make train      evalúa modelos (Fases 6-7, pendiente)"
+	@echo "  make train      validación formal (Fase 7, pendiente)"
 	@echo "  make export     escribe outputs/handoff (Fase 10, pendiente)"
 	@echo "  make dashboard  construye el dashboard (Fase 11, pendiente)"
 	@echo "  make clean      borra datos derivados regenerables"
@@ -64,6 +65,9 @@ baselines:
 
 quantile:
 	$(PY) -X utf8 -m src.models.quantile
+
+hierarchy:
+	$(PY) -X utf8 -m src.hierarchy.reconcile
 
 notebooks:
 	$(PY) -m nbconvert --to notebook --execute --inplace notebooks/*.ipynb
