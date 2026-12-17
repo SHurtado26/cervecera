@@ -21,3 +21,11 @@ fase5-lgbm_demanda_cqr-h1-4,2026-12-17,5,lgbm_demanda_cqr,config/models.yaml,53b
 fase5-lgbm_venta-h1-4,2026-12-17,5,lgbm_venta,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1834,venta observada; 12 orígenes de 2025
 fase5-lgbm_venta_cqr-h1-4,2026-12-17,5,lgbm_venta_cqr,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1822,venta observada; 12 orígenes de 2025
 fase5-nb_estructural-h1-4,2026-12-17,5,nb_estructural,config/models.yaml,53ba6371c6ff,c8be681ee792,pinball_tienda_h1-4,3.1926,venta observada; 12 orígenes de 2025
+fase7-dm-lgbm_venta_cqr-vs-auto_ets-h1-4,2026-12-17,7,lgbm_venta_cqr,src/evaluation/dm.py,53ba6371c6ff,c8be681ee792,localidades_dm_holm_de_5,5.0,vs auto_ets; vara original
+fase7-dm-lgbm_venta_cqr-vs-auto_theta-h1-8,2026-12-17,7,lgbm_venta_cqr,src/evaluation/dm.py,53ba6371c6ff,c8be681ee792,localidades_dm_holm_de_5,5.0,vs auto_theta; vara enmienda 1
+fase7-dm-lgbm_venta_cqr-vs-ma4-h1-8,2026-12-17,7,lgbm_venta_cqr,src/evaluation/dm.py,53ba6371c6ff,c8be681ee792,localidades_dm_holm_de_5,5.0,vs ma4; vara práctica actual
+fase7-dm-nb_estructural-vs-auto_ets-h1-4,2026-12-17,7,nb_estructural,src/evaluation/dm.py,53ba6371c6ff,c8be681ee792,localidades_dm_holm_de_5,5.0,vs auto_ets; vara original
+fase7-dm-nb_estructural-vs-auto_theta-h1-8,2026-12-17,7,nb_estructural,src/evaluation/dm.py,53ba6371c6ff,c8be681ee792,localidades_dm_holm_de_5,5.0,vs auto_theta; vara enmienda 1
+fase7-h4-efectos,2026-12-17,7,nb_censurada,src/evaluation,53ba6371c6ff,c8be681ee792,efectos_recuperados_de_10,8.0,intervalo 90 % agrupado por semana
+fase7-h5-placebo,2026-12-17,7,nb_censurada,src/evaluation,53ba6371c6ff,c8be681ee792,placebo_coef_log,0.00175,contiene cero: False
+fase7-h7-clima,2026-12-17,7,lgbm_venta,src/evaluation,53ba6371c6ff,c8be681ee792,wape_p50_pronostico_menos_observado,0.00092,"h = 1, 2024-2025"

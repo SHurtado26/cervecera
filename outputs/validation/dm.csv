@@ -1,0 +1,26 @@
+zone_id,n,mejora,dm,p,significativo_holm,model,base,horizons,vara
+metropolitana,12,0.135320,-5.094532,0.000174,True,lgbm_venta_cqr,auto_theta,1-8,enmienda 1
+norte_centro_historico,12,0.135306,-8.152380,0.000003,True,lgbm_venta_cqr,auto_theta,1-8,enmienda 1
+riomar,12,0.131360,-6.230207,0.000032,True,lgbm_venta_cqr,auto_theta,1-8,enmienda 1
+suroccidente,12,0.137968,-6.335721,0.000028,True,lgbm_venta_cqr,auto_theta,1-8,enmienda 1
+suroriente,12,0.129589,-9.709130,0.000000,True,lgbm_venta_cqr,auto_theta,1-8,enmienda 1
+metropolitana,12,0.107047,-3.443162,0.002747,True,lgbm_venta_cqr,auto_ets,1-4,original
+norte_centro_historico,12,0.114874,-3.156471,0.004568,True,lgbm_venta_cqr,auto_ets,1-4,original
+riomar,12,0.098863,-3.629156,0.001981,True,lgbm_venta_cqr,auto_ets,1-4,original
+suroccidente,12,0.115571,-3.314964,0.003446,True,lgbm_venta_cqr,auto_ets,1-4,original
+suroriente,12,0.103470,-3.074533,0.005287,True,lgbm_venta_cqr,auto_ets,1-4,original
+metropolitana,12,0.130834,-5.607988,0.000079,True,nb_estructural,auto_theta,1-8,enmienda 1
+norte_centro_historico,12,0.141198,-8.992926,0.000001,True,nb_estructural,auto_theta,1-8,enmienda 1
+riomar,12,0.136404,-10.008238,0.000000,True,nb_estructural,auto_theta,1-8,enmienda 1
+suroccidente,12,0.132249,-8.130967,0.000003,True,nb_estructural,auto_theta,1-8,enmienda 1
+suroriente,12,0.141808,-9.892086,0.000000,True,nb_estructural,auto_theta,1-8,enmienda 1
+metropolitana,12,0.091667,-2.938160,0.006746,True,nb_estructural,auto_ets,1-4,original
+norte_centro_historico,12,0.115651,-3.202746,0.004207,True,nb_estructural,auto_ets,1-4,original
+riomar,12,0.101180,-3.700594,0.001749,True,nb_estructural,auto_ets,1-4,original
+suroccidente,12,0.106912,-3.198989,0.004235,True,nb_estructural,auto_ets,1-4,original
+suroriente,12,0.110792,-2.922950,0.006932,True,nb_estructural,auto_ets,1-4,original
+metropolitana,12,0.182912,-3.375799,0.003094,True,lgbm_venta_cqr,ma4,1-8,práctica actual
+norte_centro_historico,12,0.203022,-3.020134,0.005826,True,lgbm_venta_cqr,ma4,1-8,práctica actual
+riomar,12,0.181554,-3.683916,0.001801,True,lgbm_venta_cqr,ma4,1-8,práctica actual
+suroccidente,12,0.215128,-3.014590,0.005884,True,lgbm_venta_cqr,ma4,1-8,práctica actual
+suroriente,12,0.199148,-2.721191,0.009945,True,lgbm_venta_cqr,ma4,1-8,práctica actual
