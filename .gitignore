@@ -32,3 +32,6 @@ _build/
 
 # Pronósticos de la evaluación: se regeneran con make baselines (pesan decenas de MB)
 outputs/**/*.parquet
+
+# Datos regenerados del análisis de sensibilidad (Fase 7): se reconstruyen con make sensitivity
+outputs/validation/sensitivity/*/

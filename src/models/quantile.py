@@ -126,7 +126,8 @@ def future_design(X_past, cols, W, stype, t: int, h: int) -> np.ndarray:
     return x
 
 
-def run() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+def run(origin_idx: list[int] | None = None) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """origin_idx: subconjunto de los 12 orígenes (análisis de sensibilidad, Fase 7)."""
     cfg, mcfg = load_config("experiment"), load_config("models")
     horizons, cov = cfg["horizons"], cfg["calibration"]["nominal_coverage"]
     stores, m = load_sales()
@@ -141,6 +142,8 @@ def run() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     cal_weeks = mcfg["conformal"]["calibration_weeks"]
     rows, coefs, cal_out = [], [], []
     for k, origin in enumerate(origins):
+        if origin_idx is not None and k not in origin_idx:
+            continue
         t0 = time.time()
         o = weeks.get_loc(origin)
         # 1. NB censurada con semanas < origen

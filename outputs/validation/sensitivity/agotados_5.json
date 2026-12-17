@@ -1,0 +1,22 @@
+{
+  "escenario": "agotados_5",
+  "agotados": 0.05565296803652968,
+  "venta_perdida": 0.019559174266478463,
+  "pinball_lgbm_demanda": 3.651888229305244,
+  "pinball_lgbm_demanda_cqr": 3.6533356138056443,
+  "pinball_lgbm_venta": 3.6389138629333235,
+  "pinball_lgbm_venta_cqr": 3.637111697384326,
+  "pinball_nb_estructural": 3.578097222222222,
+  "pinball_auto_theta": 4.2300826920564285,
+  "pinball_ma4": 4.409098032407408,
+  "mejora_vs_auto_theta": 0.14017952788148302,
+  "mejora_vs_ma4": 0.1750894013580302,
+  "localidades_dm_holm": 5,
+  "cobertura_lgbm_venta_cqr": 0.7970138888888889,
+  "sesgo_picos_sin_correccion": -0.11486294773867659,
+  "sesgo_picos_con_correccion": -0.0971603635217142,
+  "reduccion_sesgo_picos": 0.1541191878275433,
+  "efectos_recuperados_de_10": 7,
+  "placebo_contiene_cero": false,
+  "junior_local_ok": true
+}

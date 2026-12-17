@@ -137,7 +137,9 @@ def stats_forecast(obs: pd.DataFrame, origin_idx: int, model_name: str, max_h: i
 
 
 # ---------------------------------------------------------------- orquestación
-def run(levels_models: dict[str, list[str]] | None = None) -> pd.DataFrame:
+def run(
+    levels_models: dict[str, list[str]] | None = None, origin_idx: list[int] | None = None
+) -> pd.DataFrame:
     cfg = load_config("experiment")
     horizons, max_h = cfg["horizons"], max(cfg["horizons"])
     panels = load_panels()
@@ -151,6 +153,8 @@ def run(levels_models: dict[str, list[str]] | None = None) -> pd.DataFrame:
         obs, true = panels[level]
         weeks = obs.index
         origins = rolling_origins(weeks, cfg)
+        if origin_idx is not None:  # análisis de sensibilidad (Fase 7)
+            origins = [origins[i] for i in origin_idx]
         y = obs.to_numpy(float)
         for model in models:
             t0 = time.time()
