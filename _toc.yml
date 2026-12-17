@@ -9,3 +9,4 @@ chapters:
   - file: notebooks/05_cuantiles
   - file: notebooks/06_jerarquia
   - file: notebooks/07_validacion
+  - file: notebooks/08_despacho

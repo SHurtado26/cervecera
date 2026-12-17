@@ -45,8 +45,8 @@ Cada archivo descargado guarda su URL, licencia, fecha y huella (`sha256`), y un
 | 4 | Modelos base y pre-registro | Terminada |
 | 5 | Pronóstico por cuantiles, calibración conformal, corrección de agotados | Terminada |
 | 6 | Coherencia tienda → zona → ciudad | Terminada |
-| 7 | Validación con origen móvil, recuperación de efectos, sensibilidad; réplica sobre Favorita (datos reales) | En revisión (Favorita pendiente) |
-| 8 | Regla de despacho (newsvendor) y comparación de políticas | Pendiente |
+| 7 | Validación con origen móvil, recuperación de efectos, sensibilidad; réplica sobre Favorita (datos reales) | Terminada (Favorita pendiente) |
+| 8 | Regla de despacho (newsvendor) y comparación de políticas | En revisión |
 | 9 | Escenarios Monte Carlo | Pendiente |
 | 10 | Contrato de datos para el proyecto de rutas | Pendiente |
 | 11-13 | Tablero, servidor MCP, informe técnico | Pendiente |

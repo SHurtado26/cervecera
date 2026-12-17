@@ -1,6 +1,6 @@
 # Cervecera: pronóstico probabilístico de demanda y reposición en Barranquilla
 
-> **Estado: Fase 7 (validación formal, en revisión; falta la réplica con Favorita).** Ninguna cifra de este
+> **Estado: Fase 8 (regla de despacho, en revisión; falta la réplica con Favorita).** Ninguna cifra de este
 > repositorio debe leerse como resultado hasta que aparezca en la sección «Resultados»,
 > generada por código del propio repositorio.
 
@@ -71,6 +71,7 @@ y `jupyter-book build .`.
 - [05 · Pronóstico por cuantiles](notebooks/05_cuantiles.ipynb): LightGBM por cuantiles con calibración conformal y corrección de agotados por binomial negativa censurada (sintético).
 - [06 · Tiendas, localidades y ciudad](notebooks/06_jerarquia.ipynb): escenarios conjuntos de las 300 tiendas con cópula empírica y choque común; localidad y ciudad cuadran por construcción (sintético).
 - [07 · Validación](notebooks/07_validacion.ipynb): Diebold-Mariano con Holm, recuperación de efectos con intervalos, valor del pronóstico del clima y sensibilidad a los supuestos del generador (sintético; clima real).
+- [08 · Cuántas cajas despachar](notebooks/08_despacho.ipynb): regla por cuantiles (vendedor de periódicos) contra la práctica actual a igual fill rate; 25,5 % menos de costo (sintético).
 
 ## Plan y decisiones
 
