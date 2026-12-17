@@ -1,0 +1,11 @@
+{
+  "ratio": 4,
+  "k_actual": 1.68,
+  "fill_actual": 0.9515248453828108,
+  "tau_igual_fill": 0.805,
+  "fill_regla": 0.9522154961694309,
+  "ahorro": 0.25536257527782946,
+  "ahorro_lo90": 0.2238979862387598,
+  "ahorro_hi90": 0.2896672821197481,
+  "cumple_h8": true
+}
